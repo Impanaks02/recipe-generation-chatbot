@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Dataset downloads, extracted archives and reports
+datasets/raw/
+datasets/processed/
+datasets/quarantine/
+datasets/.cache/
+*.zip
+
+# Frontend
+node_modules/
+dist/
+.vite/
+
+# User uploads and model artifacts
+backend/uploads/
+uploads/
+*.pt
+*.pth
+*.onnx
+*.weights
+
+# Temporary and IDE files
+*.tmp
+*.log
+.DS_Store
+.idea/
+.vscode/
+*.swp
+!**/.env.example

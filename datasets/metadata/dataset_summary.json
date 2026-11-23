@@ -1,0 +1,78 @@
+{
+  "datasets": {
+    "fruits-360": {
+      "dataset_name": "Fruits-360",
+      "source": "https://github.com/fruits-360/fruits-360-100x100",
+      "license": "Not verified",
+      "total_image_count": 200201,
+      "valid_image_count": null,
+      "corrupted_image_count": null,
+      "annotation_count": 0,
+      "class_count": null,
+      "class_names": [],
+      "train_count": null,
+      "validation_count": null,
+      "test_count": null,
+      "image_formats": [
+        ".jpg"
+      ],
+      "download_status": "completed",
+      "extraction_status": "existing"
+    },
+    "food-ingredients-4196": {
+      "dataset_name": "Food Ingredients Dataset",
+      "source": "https://universe.roboflow.com/foodai-gtltk/food-ingredients-dataset-xvg17",
+      "license": null,
+      "total_image_count": 0,
+      "valid_image_count": null,
+      "corrupted_image_count": null,
+      "annotation_count": 0,
+      "class_count": null,
+      "class_names": [],
+      "train_count": null,
+      "validation_count": null,
+      "test_count": null,
+      "image_formats": [],
+      "download_status": "skipped",
+      "extraction_status": "unknown"
+    },
+    "food-ingredients-9780": {
+      "dataset_name": "Food Ingredients Dataset",
+      "source": "https://universe.roboflow.com/deteccion-de-alimentos/food-ingredients-dataset-z7iyx",
+      "license": null,
+      "total_image_count": 0,
+      "valid_image_count": null,
+      "corrupted_image_count": null,
+      "annotation_count": 0,
+      "class_count": null,
+      "class_names": [],
+      "train_count": null,
+      "validation_count": null,
+      "test_count": null,
+      "image_formats": [],
+      "download_status": "skipped",
+      "extraction_status": "unknown"
+    },
+    "multiclass-fruits-vegetables": {
+      "dataset_name": "Multi-Class Fruit and Vegetable Detection",
+      "source": "https://zenodo.org/records/18904638",
+      "license": {
+        "id": "cc-by-4.0"
+      },
+      "total_image_count": 20216,
+      "valid_image_count": null,
+      "corrupted_image_count": null,
+      "annotation_count": 20218,
+      "class_count": null,
+      "class_names": [],
+      "train_count": null,
+      "validation_count": null,
+      "test_count": null,
+      "image_formats": [
+        ".jpg"
+      ],
+      "download_status": "completed",
+      "extraction_status": "unknown"
+    }
+  }
+}

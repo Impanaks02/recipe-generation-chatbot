@@ -1,0 +1,35 @@
+# Set `path` to this directory or an absolute path when training.
+path: .
+train: images/train
+val: images/val
+test: images/test
+names:
+  0: tomato
+  1: onion
+  2: potato
+  3: carrot
+  4: capsicum
+  5: spinach
+  6: cabbage
+  7: cauliflower
+  8: cucumber
+  9: brinjal
+  10: apple
+  11: banana
+  12: orange
+  13: mango
+  14: lemon
+  15: rice
+  16: paneer
+  17: tofu
+  18: egg
+  19: chicken
+  20: chickpeas
+  21: garlic
+  22: ginger
+  23: coriander leaves
+  24: cumin
+  25: turmeric
+  26: black pepper
+  27: olive oil
+  28: coconut milk

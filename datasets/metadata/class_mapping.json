@@ -1,0 +1,49 @@
+{
+  "class_mapping": {
+    "bell pepper": {
+      "original": "bell pepper",
+      "normalized": "capsicum",
+      "source_datasets": []
+    },
+    "green pepper": {
+      "original": "green pepper",
+      "normalized": "capsicum",
+      "source_datasets": []
+    },
+    "cilantro": {
+      "original": "cilantro",
+      "normalized": "coriander leaves",
+      "source_datasets": []
+    },
+    "coriander": {
+      "original": "coriander",
+      "normalized": "coriander leaves",
+      "source_datasets": []
+    },
+    "aubergine": {
+      "original": "aubergine",
+      "normalized": "brinjal",
+      "source_datasets": []
+    },
+    "eggplant": {
+      "original": "eggplant",
+      "normalized": "brinjal",
+      "source_datasets": []
+    },
+    "scallion": {
+      "original": "scallion",
+      "normalized": "spring onion",
+      "source_datasets": []
+    },
+    "green onion": {
+      "original": "green onion",
+      "normalized": "spring onion",
+      "source_datasets": []
+    },
+    "garbanzo beans": {
+      "original": "garbanzo beans",
+      "normalized": "chickpeas",
+      "source_datasets": []
+    }
+  }
+}

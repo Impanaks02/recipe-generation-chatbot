@@ -1,0 +1,353 @@
+{
+  "dataset_name": "Phase 4 curated original seed recipes",
+  "dataset_note": "Original small development dataset. Preparation and cooking times are draft estimates, not source-verified. No nutrition values, external source claims, or image URLs are included. Cooking fat type and quantity are left unspecified where the method calls for oil.",
+  "recipes": [
+    {
+      "id": "phase4-vegetable-pulao-v1",
+      "name": "Vegetable Pulao",
+      "description": "A one-pot rice dish with vegetables and warming spices.",
+      "cuisine": "Indian",
+      "meal_type": "main",
+      "preparation_time": 15,
+      "cooking_time": 30,
+      "servings": 4,
+      "difficulty": "easy",
+      "dietary_tags": {
+        "vegetarian": true,
+        "vegan": true,
+        "gluten_free": true,
+        "dairy_free": true,
+        "egg_free": true
+      },
+      "ingredients": [
+        "1 1/2 cups rice",
+        "1 medium carrot, diced",
+        "1/2 cup green peas",
+        "1 onion, sliced",
+        "1 teaspoon cumin",
+        "cooking oil"
+      ],
+      "instructions": [
+        "Rinse the rice until the water runs mostly clear.",
+        "Warm the oil in a pot and cook cumin and sliced onion until fragrant.",
+        "Add diced carrot and peas; stir for a few minutes.",
+        "Add rice and 3 cups water, cover, and simmer until tender.",
+        "Rest covered for 5 minutes, then fluff and serve."
+      ],
+      "source": "Phase 4 curated original seed recipes"
+    },
+    {
+      "id": "phase4-tomato-rice-v1",
+      "name": "Tomato Rice",
+      "description": "Rice cooked with a bright tomato, onion, and spice base.",
+      "cuisine": "Indian",
+      "meal_type": "main",
+      "preparation_time": 10,
+      "cooking_time": 25,
+      "servings": 3,
+      "difficulty": "easy",
+      "dietary_tags": {
+        "vegetarian": true,
+        "vegan": true,
+        "gluten_free": true,
+        "dairy_free": true,
+        "egg_free": true
+      },
+      "ingredients": [
+        "1 1/2 cups rice",
+        "3 medium tomatoes, chopped",
+        "1 onion, sliced",
+        "2 cloves garlic, minced",
+        "1/4 teaspoon turmeric powder",
+        "cooking oil"
+      ],
+      "instructions": [
+        "Cook rice separately until just tender.",
+        "Warm oil and cook chopped onion and garlic until soft.",
+        "Add chopped tomatoes and turmeric; cook until the tomatoes soften.",
+        "Fold the cooked rice into the tomato mixture and warm through.",
+        "Taste and serve hot."
+      ],
+      "source": "Phase 4 curated original seed recipes"
+    },
+    {
+      "id": "phase4-aloo-gobi-v1",
+      "name": "Aloo Gobi",
+      "description": "Potato and cauliflower cooked with ginger and turmeric.",
+      "cuisine": "Indian",
+      "meal_type": "main",
+      "preparation_time": 15,
+      "cooking_time": 35,
+      "servings": 4,
+      "difficulty": "easy",
+      "dietary_tags": {
+        "vegetarian": true,
+        "vegan": true,
+        "gluten_free": true,
+        "dairy_free": true,
+        "egg_free": true
+      },
+      "ingredients": [
+        "2 potatoes, cubed",
+        "1 small head cauliflower, cut into florets",
+        "1 onion, sliced",
+        "1 tablespoon ginger, minced",
+        "1/2 teaspoon turmeric powder",
+        "cooking oil"
+      ],
+      "instructions": [
+        "Cut the potatoes and cauliflower into bite-size pieces.",
+        "Warm oil in a covered pan and soften the onion and ginger.",
+        "Stir in turmeric, potato, cauliflower, and a splash of water.",
+        "Cover and cook, stirring occasionally, until the vegetables are tender.",
+        "Season to taste and serve."
+      ],
+      "source": "Phase 4 curated original seed recipes"
+    },
+    {
+      "id": "phase4-vegetable-upma-v1",
+      "name": "Vegetable Upma",
+      "description": "A savory semolina breakfast with vegetables and mustard seeds.",
+      "cuisine": "Indian",
+      "meal_type": "breakfast",
+      "preparation_time": 10,
+      "cooking_time": 20,
+      "servings": 3,
+      "difficulty": "easy",
+      "dietary_tags": {
+        "vegetarian": true,
+        "vegan": true,
+        "gluten_free": false,
+        "dairy_free": true,
+        "egg_free": true
+      },
+      "ingredients": [
+        "1 cup semolina",
+        "1 medium carrot, diced",
+        "1/2 cup green peas",
+        "1 onion, sliced",
+        "1/2 teaspoon mustard seeds",
+        "cooking oil"
+      ],
+      "instructions": [
+        "Dry-toast semolina in a pan until lightly fragrant; set aside.",
+        "Warm oil and pop the mustard seeds, then cook the onion until soft.",
+        "Add carrot, peas, and 2 1/2 cups water; simmer until vegetables soften.",
+        "Slowly stir in semolina, stirring to avoid lumps.",
+        "Cover on low heat for 3 minutes and serve warm."
+      ],
+      "source": "Phase 4 curated original seed recipes"
+    },
+    {
+      "id": "phase4-palak-paneer-v1",
+      "name": "Palak Paneer",
+      "description": "Paneer in a gently spiced spinach sauce.",
+      "cuisine": "Indian",
+      "meal_type": "main",
+      "preparation_time": 15,
+      "cooking_time": 30,
+      "servings": 4,
+      "difficulty": "medium",
+      "dietary_tags": {
+        "vegetarian": true,
+        "vegan": false,
+        "gluten_free": true,
+        "dairy_free": false,
+        "egg_free": true
+      },
+      "ingredients": [
+        "300 g spinach",
+        "200 g paneer, cubed",
+        "1 onion, chopped",
+        "1 tomato, chopped",
+        "2 cloves garlic, minced",
+        "1 teaspoon ginger, minced",
+        "1/4 teaspoon turmeric powder",
+        "cooking oil"
+      ],
+      "instructions": [
+        "Blanch spinach briefly, cool it, and blend into a coarse puree.",
+        "Cook onion, garlic, and ginger in a little oil until softened.",
+        "Add tomato and turmeric; cook until the tomato softens.",
+        "Stir in spinach and simmer gently for 5 minutes.",
+        "Add paneer, warm through, and serve."
+      ],
+      "source": "Phase 4 curated original seed recipes"
+    },
+    {
+      "id": "phase4-chana-masala-v1",
+      "name": "Chana Masala",
+      "description": "Chickpeas simmered with tomato, onion, and warming spices.",
+      "cuisine": "Indian",
+      "meal_type": "main",
+      "preparation_time": 12,
+      "cooking_time": 35,
+      "servings": 4,
+      "difficulty": "easy",
+      "dietary_tags": {
+        "vegetarian": true,
+        "vegan": true,
+        "gluten_free": true,
+        "dairy_free": true,
+        "egg_free": true
+      },
+      "ingredients": [
+        "2 cups cooked chickpeas",
+        "2 tomatoes, chopped",
+        "1 onion, chopped",
+        "2 cloves garlic, minced",
+        "1 teaspoon ginger, minced",
+        "1 teaspoon cumin",
+        "1/2 teaspoon turmeric powder",
+        "cooking oil",
+        "2 tablespoons coriander leaves (optional)"
+      ],
+      "instructions": [
+        "Warm oil in a pan and cook the onion until translucent.",
+        "Add garlic, ginger, cumin, and turmeric; stir until fragrant.",
+        "Add tomatoes and cook until softened.",
+        "Stir in chickpeas and 1 cup water; simmer until the sauce thickens.",
+        "Finish with coriander leaves if using and serve."
+      ],
+      "source": "Phase 4 curated original seed recipes"
+    },
+    {
+      "id": "phase4-vegetable-khichdi-v1",
+      "name": "Vegetable Khichdi",
+      "description": "A soft one-pot rice and lentil meal with vegetables.",
+      "cuisine": "Indian",
+      "meal_type": "main",
+      "preparation_time": 12,
+      "cooking_time": 30,
+      "servings": 4,
+      "difficulty": "easy",
+      "dietary_tags": {
+        "vegetarian": true,
+        "vegan": true,
+        "gluten_free": true,
+        "dairy_free": true,
+        "egg_free": true
+      },
+      "ingredients": [
+        "1 cup rice",
+        "1/2 cup lentils",
+        "1 carrot, diced",
+        "1/2 cup green peas",
+        "1/2 teaspoon turmeric powder",
+        "cooking oil"
+      ],
+      "instructions": [
+        "Rinse rice and lentils together.",
+        "Warm oil in a pot and stir in turmeric.",
+        "Add rice, lentils, carrot, peas, and 5 cups water.",
+        "Cover and simmer, stirring occasionally, until soft and porridge-like.",
+        "Add water as needed to reach the preferred consistency and serve warm."
+      ],
+      "source": "Phase 4 curated original seed recipes"
+    },
+    {
+      "id": "phase4-paneer-bhurji-v1",
+      "name": "Paneer Bhurji",
+      "description": "Crumbled paneer cooked with onion, tomato, and spices.",
+      "cuisine": "Indian",
+      "meal_type": "main",
+      "preparation_time": 10,
+      "cooking_time": 20,
+      "servings": 3,
+      "difficulty": "easy",
+      "dietary_tags": {
+        "vegetarian": true,
+        "vegan": false,
+        "gluten_free": true,
+        "dairy_free": false,
+        "egg_free": true
+      },
+      "ingredients": [
+        "250 g paneer, crumbled",
+        "1 onion, chopped",
+        "1 tomato, chopped",
+        "1 capsicum, chopped",
+        "1/2 teaspoon cumin",
+        "1/4 teaspoon turmeric powder",
+        "1 green chili (optional)",
+        "cooking oil"
+      ],
+      "instructions": [
+        "Warm oil in a pan and cook cumin and onion until soft.",
+        "Add capsicum and green chili if using; cook for a few minutes.",
+        "Stir in tomato and turmeric and cook until softened.",
+        "Fold in crumbled paneer and warm through.",
+        "Serve hot."
+      ],
+      "source": "Phase 4 curated original seed recipes"
+    },
+    {
+      "id": "phase4-lemon-rice-v1",
+      "name": "Lemon Rice",
+      "description": "Rice tossed with lemon, mustard seeds, curry leaves, and turmeric.",
+      "cuisine": "Indian",
+      "meal_type": "main",
+      "preparation_time": 10,
+      "cooking_time": 18,
+      "servings": 3,
+      "difficulty": "easy",
+      "dietary_tags": {
+        "vegetarian": true,
+        "vegan": true,
+        "gluten_free": true,
+        "dairy_free": true,
+        "egg_free": true
+      },
+      "ingredients": [
+        "2 cups cooked rice",
+        "1 lemon, juiced",
+        "1 teaspoon mustard seeds",
+        "8 curry leaves",
+        "1/4 teaspoon turmeric powder",
+        "cooking oil"
+      ],
+      "instructions": [
+        "Warm oil in a pan and add mustard seeds.",
+        "When they begin to pop, add curry leaves and turmeric.",
+        "Add cooked rice and toss gently to coat.",
+        "Turn off the heat and stir in lemon juice.",
+        "Taste and serve warm or at room temperature."
+      ],
+      "source": "Phase 4 curated original seed recipes"
+    },
+    {
+      "id": "phase4-aloo-capsicum-v1",
+      "name": "Aloo Capsicum",
+      "description": "Potato and capsicum sautéed with cumin and turmeric.",
+      "cuisine": "Indian",
+      "meal_type": "side",
+      "preparation_time": 12,
+      "cooking_time": 25,
+      "servings": 4,
+      "difficulty": "easy",
+      "dietary_tags": {
+        "vegetarian": true,
+        "vegan": true,
+        "gluten_free": true,
+        "dairy_free": true,
+        "egg_free": true
+      },
+      "ingredients": [
+        "2 potatoes, cubed",
+        "1 capsicum, chopped",
+        "1/2 teaspoon cumin",
+        "1/4 teaspoon turmeric powder",
+        "cooking oil",
+        "1 green chili (optional)"
+      ],
+      "instructions": [
+        "Warm oil in a covered pan and add cumin.",
+        "Add potato, turmeric, and a splash of water; cover and cook until nearly tender.",
+        "Add capsicum and green chili if using.",
+        "Cook uncovered, stirring occasionally, until vegetables are tender.",
+        "Serve as a side dish."
+      ],
+      "source": "Phase 4 curated original seed recipes"
+    }
+  ]
+}

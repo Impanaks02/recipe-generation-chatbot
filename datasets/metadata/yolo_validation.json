@@ -1,0 +1,1409 @@
+{
+  "root": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets",
+  "invalid_images": 134,
+  "valid_images": 20082,
+  "records": [
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/test/images/68A1281-scaled_jpg.rf.3393e8a2d5934d85c145e26eb259f61b.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/test/labels/68A1281-scaled_jpg.rf.3393e8a2d5934d85c145e26eb259f61b.txt",
+      "errors": [
+        "line 3: expected 5 values, got 43",
+        "line 4: expected 5 values, got 37",
+        "line 5: expected 5 values, got 55",
+        "line 6: expected 5 values, got 87",
+        "line 7: expected 5 values, got 57"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/test/images/8796966125598_jpg.rf.6b7f2553a2e0157fdd43d1997bcc79f1.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/test/labels/8796966125598_jpg.rf.6b7f2553a2e0157fdd43d1997bcc79f1.txt",
+      "errors": [
+        "line 1: expected 5 values, got 49",
+        "line 2: expected 5 values, got 51",
+        "line 3: expected 5 values, got 45",
+        "line 4: expected 5 values, got 41"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/test/images/9daae43e7d1919e0070fd072aa1475d7-640x410_jpg.rf.8ef10856bb749ee55690bca5d88f43a7.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/test/labels/9daae43e7d1919e0070fd072aa1475d7-640x410_jpg.rf.8ef10856bb749ee55690bca5d88f43a7.txt",
+      "errors": [
+        "line 1: expected 5 values, got 33",
+        "line 2: expected 5 values, got 31",
+        "line 3: expected 5 values, got 23",
+        "line 4: expected 5 values, got 29",
+        "line 5: expected 5 values, got 29",
+        "line 6: expected 5 values, got 25",
+        "line 7: expected 5 values, got 21",
+        "line 8: expected 5 values, got 25",
+        "line 9: expected 5 values, got 23",
+        "line 10: expected 5 values, got 21",
+        "line 11: expected 5 values, got 23",
+        "line 12: expected 5 values, got 19",
+        "line 13: expected 5 values, got 19",
+        "line 14: expected 5 values, got 21",
+        "line 15: expected 5 values, got 19"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/test/images/Fuji-776x1024_jpg.rf.bc15572fd7be93129e9eab8257a24477.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/test/labels/Fuji-776x1024_jpg.rf.bc15572fd7be93129e9eab8257a24477.txt",
+      "errors": [
+        "line 1: expected 5 values, got 55",
+        "line 2: expected 5 values, got 61"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/test/images/J001_jpg.rf.6989fdc6df99169357d6afbb6bd0b08f.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/test/labels/J001_jpg.rf.6989fdc6df99169357d6afbb6bd0b08f.txt",
+      "errors": [
+        "line 10: expected 5 values, got 37",
+        "line 18: expected 5 values, got 61"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/test/images/apples-g8f0db3cf5_1920_jpg.rf.7f95194be67e70d5751b3dbf079d6b7e.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/test/labels/apples-g8f0db3cf5_1920_jpg.rf.7f95194be67e70d5751b3dbf079d6b7e.txt",
+      "errors": [
+        "line 1: expected 5 values, got 29",
+        "line 2: expected 5 values, got 37"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/test/images/freshorange8_jpg.rf.dc567824112b111cc3c79d24279fe043.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/test/labels/freshorange8_jpg.rf.dc567824112b111cc3c79d24279fe043.txt",
+      "errors": [
+        "line 1: expected 5 values, got 23",
+        "line 2: expected 5 values, got 21",
+        "line 3: expected 5 values, got 23",
+        "line 4: expected 5 values, got 25",
+        "line 5: expected 5 values, got 21",
+        "line 6: expected 5 values, got 21",
+        "line 7: expected 5 values, got 21",
+        "line 8: expected 5 values, got 31",
+        "line 9: expected 5 values, got 29",
+        "line 10: expected 5 values, got 23",
+        "line 11: expected 5 values, got 27",
+        "line 12: expected 5 values, got 17",
+        "line 13: expected 5 values, got 19",
+        "line 14: expected 5 values, got 29",
+        "line 15: expected 5 values, got 25",
+        "line 16: expected 5 values, got 23",
+        "line 17: expected 5 values, got 19",
+        "line 18: expected 5 values, got 15",
+        "line 19: expected 5 values, got 23",
+        "line 20: expected 5 values, got 23",
+        "line 21: expected 5 values, got 17",
+        "line 22: expected 5 values, got 15",
+        "line 23: expected 5 values, got 13",
+        "line 24: expected 5 values, got 15",
+        "line 25: expected 5 values, got 19",
+        "line 26: expected 5 values, got 17",
+        "line 27: expected 5 values, got 19",
+        "line 28: expected 5 values, got 17",
+        "line 29: expected 5 values, got 17",
+        "line 30: expected 5 values, got 17",
+        "line 31: expected 5 values, got 17",
+        "line 32: expected 5 values, got 25",
+        "line 33: expected 5 values, got 17",
+        "line 34: expected 5 values, got 19",
+        "line 35: expected 5 values, got 19",
+        "line 36: expected 5 values, got 15",
+        "line 37: expected 5 values, got 13",
+        "line 38: expected 5 values, got 19",
+        "line 39: expected 5 values, got 21",
+        "line 40: expected 5 values, got 19",
+        "line 41: expected 5 values, got 17",
+        "line 42: expected 5 values, got 15",
+        "line 43: expected 5 values, got 17",
+        "line 44: expected 5 values, got 17",
+        "line 45: expected 5 values, got 17",
+        "line 46: expected 5 values, got 23",
+        "line 47: expected 5 values, got 23",
+        "line 48: expected 5 values, got 17",
+        "line 49: expected 5 values, got 11",
+        "line 50: expected 5 values, got 15",
+        "line 51: expected 5 values, got 19"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/test/images/istockphoto-1043663552-612x612_jpg.rf.0dbbb60c94704e37ea8e71fa7b9acadc.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/test/labels/istockphoto-1043663552-612x612_jpg.rf.0dbbb60c94704e37ea8e71fa7b9acadc.txt",
+      "errors": [
+        "line 1: expected 5 values, got 35",
+        "line 2: expected 5 values, got 37"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/test/images/istockphoto-1053390238-170667a_jpg.rf.3c56a997020156d74352194ad86222e3.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/test/labels/istockphoto-1053390238-170667a_jpg.rf.3c56a997020156d74352194ad86222e3.txt",
+      "errors": [
+        "line 2: expected 5 values, got 23"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/test/images/istockphoto-1279143710-612x612_jpg.rf.09f25e2f815892bdcdc5e4d8f17b7c23.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/test/labels/istockphoto-1279143710-612x612_jpg.rf.09f25e2f815892bdcdc5e4d8f17b7c23.txt",
+      "errors": [
+        "line 1: expected 5 values, got 35",
+        "line 2: expected 5 values, got 41",
+        "line 3: expected 5 values, got 33",
+        "line 4: expected 5 values, got 39",
+        "line 5: expected 5 values, got 43"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/test/images/istockphoto-1344600467-612x612_jpg.rf.67a5cef44d34acc833289d187eebfbfe.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/test/labels/istockphoto-1344600467-612x612_jpg.rf.67a5cef44d34acc833289d187eebfbfe.txt",
+      "errors": [
+        "line 1: expected 5 values, got 83"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/test/images/istockphoto-1371566508-612x612_jpg.rf.5f7790218cc1785ac018fc2d367bcf50.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/test/labels/istockphoto-1371566508-612x612_jpg.rf.5f7790218cc1785ac018fc2d367bcf50.txt",
+      "errors": [
+        "line 1: expected 5 values, got 31",
+        "line 2: expected 5 values, got 25",
+        "line 3: expected 5 values, got 33",
+        "line 4: expected 5 values, got 33",
+        "line 5: expected 5 values, got 29",
+        "line 6: expected 5 values, got 33",
+        "line 7: expected 5 values, got 29"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/test/images/istockphoto-1399396369-612x612_jpg.rf.40d34d2ba4c44058b0a4b599871609bf.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/test/labels/istockphoto-1399396369-612x612_jpg.rf.40d34d2ba4c44058b0a4b599871609bf.txt",
+      "errors": [
+        "line 1: expected 5 values, got 61"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/test/images/istockphoto-157312563-612x612_jpg.rf.071913351f3c1b5e39de85c10a047b1d.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/test/labels/istockphoto-157312563-612x612_jpg.rf.071913351f3c1b5e39de85c10a047b1d.txt",
+      "errors": [
+        "line 1: expected 5 values, got 71"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/test/images/istockphoto-474178403-612x612_jpg.rf.d92f92e0e275e16ba3558f7e959e6412.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/test/labels/istockphoto-474178403-612x612_jpg.rf.d92f92e0e275e16ba3558f7e959e6412.txt",
+      "errors": [
+        "line 1: expected 5 values, got 107"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/test/images/istockphoto-494037460-612x612_jpg.rf.2a07d711371af3d7887a070ad6ea60c4.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/test/labels/istockphoto-494037460-612x612_jpg.rf.2a07d711371af3d7887a070ad6ea60c4.txt",
+      "errors": [
+        "line 1: expected 5 values, got 83"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/images/-_jpg.rf.f441aad23c8a98e85b94e2961c160d83.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/labels/-_jpg.rf.f441aad23c8a98e85b94e2961c160d83.txt",
+      "errors": [
+        "line 6: expected 5 values, got 55"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/images/007_2-750x500-1-_jpg.rf.40579bc4dc322ed0112c131acc320789.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/labels/007_2-750x500-1-_jpg.rf.40579bc4dc322ed0112c131acc320789.txt",
+      "errors": [
+        "line 1: expected 5 values, got 35",
+        "line 2: expected 5 values, got 33",
+        "line 3: expected 5 values, got 29",
+        "line 4: expected 5 values, got 23",
+        "line 5: expected 5 values, got 27",
+        "line 6: expected 5 values, got 33",
+        "line 7: expected 5 values, got 23",
+        "line 8: expected 5 values, got 31",
+        "line 9: expected 5 values, got 21",
+        "line 10: expected 5 values, got 33",
+        "line 11: expected 5 values, got 17",
+        "line 12: expected 5 values, got 15",
+        "line 13: expected 5 values, got 29",
+        "line 14: expected 5 values, got 37",
+        "line 15: expected 5 values, got 25",
+        "line 16: expected 5 values, got 41",
+        "line 17: expected 5 values, got 29"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/images/03bceb90165b9ef92d6ed2f24c1fa001_m_jpg.rf.8c028b031d34bb8787746d15a978638d.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/labels/03bceb90165b9ef92d6ed2f24c1fa001_m_jpg.rf.8c028b031d34bb8787746d15a978638d.txt",
+      "errors": [
+        "line 1: expected 5 values, got 63",
+        "line 2: expected 5 values, got 73",
+        "line 3: expected 5 values, got 69",
+        "line 4: expected 5 values, got 65",
+        "line 5: expected 5 values, got 59",
+        "line 6: expected 5 values, got 69",
+        "line 7: expected 5 values, got 57"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/images/0448000100661_jpg.rf.bb4ca551fa321bf6b18ca869c8bb3e2e.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/labels/0448000100661_jpg.rf.bb4ca551fa321bf6b18ca869c8bb3e2e.txt",
+      "errors": [
+        "line 1: expected 5 values, got 33",
+        "line 2: expected 5 values, got 21",
+        "line 3: expected 5 values, got 41",
+        "line 5: expected 5 values, got 25",
+        "line 6: expected 5 values, got 59",
+        "line 9: expected 5 values, got 25"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/images/0448000100663_jpg.rf.36ba3585cb4ce5338efd86de2bbb630b.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/labels/0448000100663_jpg.rf.36ba3585cb4ce5338efd86de2bbb630b.txt",
+      "errors": [
+        "line 17: expected 5 values, got 19"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/images/201218_og_jpg.rf.a3ac73b5776c9a236f9dbdde37b4bd38.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/labels/201218_og_jpg.rf.a3ac73b5776c9a236f9dbdde37b4bd38.txt",
+      "errors": [
+        "line 1: expected 5 values, got 55",
+        "line 2: expected 5 values, got 63",
+        "line 3: expected 5 values, got 43"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/images/2901e8acf5f7573e077798512ed55601_8a5339722e8ac6047b3a89c107f630ec_jpg.rf.1c9313d80a5b9ddf609180fd1e2935b3.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/labels/2901e8acf5f7573e077798512ed55601_8a5339722e8ac6047b3a89c107f630ec_jpg.rf.1c9313d80a5b9ddf609180fd1e2935b3.txt",
+      "errors": [
+        "line 26: expected 5 values, got 19",
+        "line 30: expected 5 values, got 27",
+        "line 31: expected 5 values, got 21",
+        "line 42: expected 5 values, got 27",
+        "line 43: expected 5 values, got 17",
+        "line 44: expected 5 values, got 23",
+        "line 55: expected 5 values, got 21",
+        "line 57: expected 5 values, got 17",
+        "line 58: expected 5 values, got 17",
+        "line 59: expected 5 values, got 21"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/images/2_jpg.rf.7cb5aafe300282dde48e4d22ea9dcf98.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/labels/2_jpg.rf.7cb5aafe300282dde48e4d22ea9dcf98.txt",
+      "errors": [
+        "line 5: expected 5 values, got 25",
+        "line 6: expected 5 values, got 43",
+        "line 7: expected 5 values, got 43",
+        "line 8: expected 5 values, got 43"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/images/33999-6EGpC19dcBWYv4NTEQUv_lrg_re_jpg.rf.ea97ca4b8f798a398e4e278c3f20e520.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/labels/33999-6EGpC19dcBWYv4NTEQUv_lrg_re_jpg.rf.ea97ca4b8f798a398e4e278c3f20e520.txt",
+      "errors": [
+        "line 7: expected 5 values, got 25",
+        "line 9: expected 5 values, got 29",
+        "line 10: expected 5 values, got 25",
+        "line 11: expected 5 values, got 17",
+        "line 12: expected 5 values, got 21",
+        "line 13: expected 5 values, got 19",
+        "line 14: expected 5 values, got 27",
+        "line 15: expected 5 values, got 17",
+        "line 18: expected 5 values, got 19"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/images/5437_jpg.rf.b873a7f81dddaa13086afc886ef16daf.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/labels/5437_jpg.rf.b873a7f81dddaa13086afc886ef16daf.txt",
+      "errors": [
+        "line 4: expected 5 values, got 35",
+        "line 5: expected 5 values, got 39",
+        "line 6: expected 5 values, got 37",
+        "line 7: expected 5 values, got 35",
+        "line 8: expected 5 values, got 47"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/images/5937apple_tree_jpg.rf.f348d3d3c87aed44193445ad1e2758e5.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/labels/5937apple_tree_jpg.rf.f348d3d3c87aed44193445ad1e2758e5.txt",
+      "errors": [
+        "line 1: expected 5 values, got 31",
+        "line 2: expected 5 values, got 39",
+        "line 3: expected 5 values, got 33",
+        "line 4: expected 5 values, got 29"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/images/5a15ec0d-s_jpg.rf.4186a55f9e4951372981dcbd769b8c1e.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/labels/5a15ec0d-s_jpg.rf.4186a55f9e4951372981dcbd769b8c1e.txt",
+      "errors": [
+        "line 4: expected 5 values, got 35",
+        "line 5: expected 5 values, got 27",
+        "line 6: expected 5 values, got 23",
+        "line 7: expected 5 values, got 27",
+        "line 9: expected 5 values, got 21",
+        "line 10: expected 5 values, got 29"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/images/62_jpg.rf.dc622eccabae78d96e2c48caa7259cfe.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/labels/62_jpg.rf.dc622eccabae78d96e2c48caa7259cfe.txt",
+      "errors": [
+        "line 1: expected 5 values, got 37",
+        "line 2: expected 5 values, got 33"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/images/70b24cff5c105576306c0245906c979f_1464195188_jpg.rf.45ed19b294df231d37d1bddb887db937.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/labels/70b24cff5c105576306c0245906c979f_1464195188_jpg.rf.45ed19b294df231d37d1bddb887db937.txt",
+      "errors": [
+        "line 15: expected 5 values, got 45",
+        "line 16: expected 5 values, got 51",
+        "line 17: expected 5 values, got 45"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/images/81gdIAwlmAL_jpg.rf.4247f023c35a818fa682dbb71e1d96c7.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/labels/81gdIAwlmAL_jpg.rf.4247f023c35a818fa682dbb71e1d96c7.txt",
+      "errors": [
+        "line 10: expected 5 values, got 67"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/images/85_jpg.rf.b2052078192d8394d2582151a8576d72.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/labels/85_jpg.rf.b2052078192d8394d2582151a8576d72.txt",
+      "errors": [
+        "line 1: expected 5 values, got 41",
+        "line 2: expected 5 values, got 39"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/images/88_jpg.rf.5899689b44ba8ed95c1aa70a34d45ad6.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/labels/88_jpg.rf.5899689b44ba8ed95c1aa70a34d45ad6.txt",
+      "errors": [
+        "line 1: expected 5 values, got 31",
+        "line 2: expected 5 values, got 15",
+        "line 3: expected 5 values, got 15",
+        "line 4: expected 5 values, got 33",
+        "line 5: expected 5 values, got 27",
+        "line 6: expected 5 values, got 25",
+        "line 7: expected 5 values, got 25",
+        "line 8: expected 5 values, got 17",
+        "line 9: expected 5 values, got 25",
+        "line 10: expected 5 values, got 27",
+        "line 11: expected 5 values, got 17"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/images/Apple-Jonagold_jpg.rf.cf0d0f81dc6db1ae816aff354d06d94e.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/labels/Apple-Jonagold_jpg.rf.cf0d0f81dc6db1ae816aff354d06d94e.txt",
+      "errors": [
+        "line 1: expected 5 values, got 51",
+        "line 2: expected 5 values, got 49",
+        "line 3: expected 5 values, got 25",
+        "line 4: expected 5 values, got 35",
+        "line 5: expected 5 values, got 43"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/images/Apple-Tree-1-_jpg.rf.827557a983d01ce35ff1bed1d62e51d5.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/labels/Apple-Tree-1-_jpg.rf.827557a983d01ce35ff1bed1d62e51d5.txt",
+      "errors": [
+        "line 2: expected 5 values, got 39"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/images/Apple-tree-Photos_jpg.rf.e3b5b54155a4de246ebfcf15ab5969a2.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/labels/Apple-tree-Photos_jpg.rf.e3b5b54155a4de246ebfcf15ab5969a2.txt",
+      "errors": [
+        "line 4: expected 5 values, got 59",
+        "line 5: expected 5 values, got 59",
+        "line 6: expected 5 values, got 51",
+        "line 7: expected 5 values, got 81",
+        "line 8: expected 5 values, got 65"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/images/Apple-tree-best_jpg.rf.17d7b13c3f5e300a852f4f62b17f3f45.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/labels/Apple-tree-best_jpg.rf.17d7b13c3f5e300a852f4f62b17f3f45.txt",
+      "errors": [
+        "line 1: expected 5 values, got 29",
+        "line 2: expected 5 values, got 33",
+        "line 3: expected 5 values, got 37",
+        "line 4: expected 5 values, got 33",
+        "line 5: expected 5 values, got 29",
+        "line 6: expected 5 values, got 27"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/images/Beni-Shogun-fuji-Apple_jpg.rf.651798c6eac44d1c998cceadd33c698c.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/labels/Beni-Shogun-fuji-Apple_jpg.rf.651798c6eac44d1c998cceadd33c698c.txt",
+      "errors": [
+        "line 1: expected 5 values, got 43",
+        "line 2: expected 5 values, got 43",
+        "line 3: expected 5 values, got 21"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/images/DSC_2361_jpg.rf.f4ebd43a24d68a0aeec2d0eea0b3343d.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/labels/DSC_2361_jpg.rf.f4ebd43a24d68a0aeec2d0eea0b3343d.txt",
+      "errors": [
+        "line 1: expected 5 values, got 21",
+        "line 2: expected 5 values, got 19"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/images/Fuji-Apple_jpg.rf.ebd3f6831f4383dc95fe5ed10da03ffd.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/labels/Fuji-Apple_jpg.rf.ebd3f6831f4383dc95fe5ed10da03ffd.txt",
+      "errors": [
+        "line 1: expected 5 values, got 53",
+        "line 2: expected 5 values, got 79"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/images/IMG_3810_JPG.rf.5aef129c7ca82e6adf11a9321e65d4e4.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/labels/IMG_3810_JPG.rf.5aef129c7ca82e6adf11a9321e65d4e4.txt",
+      "errors": [
+        "line 7: expected 5 values, got 19",
+        "line 8: expected 5 values, got 11",
+        "line 9: expected 5 values, got 21",
+        "line 10: expected 5 values, got 11",
+        "line 11: expected 5 values, got 21",
+        "line 12: expected 5 values, got 19",
+        "line 13: expected 5 values, got 21",
+        "line 14: expected 5 values, got 19",
+        "line 15: expected 5 values, got 15",
+        "line 16: expected 5 values, got 17",
+        "line 17: expected 5 values, got 13",
+        "line 18: expected 5 values, got 19",
+        "line 19: expected 5 values, got 19",
+        "line 20: expected 5 values, got 19",
+        "line 21: expected 5 values, got 19"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/images/IMG_3861_JPG.rf.eb4034078ebf7954a0c1ad39200133cb.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/labels/IMG_3861_JPG.rf.eb4034078ebf7954a0c1ad39200133cb.txt",
+      "errors": [
+        "line 18: expected 5 values, got 15",
+        "line 19: expected 5 values, got 11",
+        "line 20: expected 5 values, got 13",
+        "line 21: expected 5 values, got 21",
+        "line 22: expected 5 values, got 15",
+        "line 23: expected 5 values, got 15",
+        "line 24: expected 5 values, got 13"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/images/IMG_3893_JPG.rf.a41bdacc66e6c036faf8c8933426e229.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/labels/IMG_3893_JPG.rf.a41bdacc66e6c036faf8c8933426e229.txt",
+      "errors": [
+        "line 16: expected 5 values, got 17",
+        "line 17: expected 5 values, got 19",
+        "line 18: expected 5 values, got 17"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/images/IMG_6385-e1548795238409-225x300_jpg.rf.fc858508ccb98d7b6c1c514c06ca35d0.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/labels/IMG_6385-e1548795238409-225x300_jpg.rf.fc858508ccb98d7b6c1c514c06ca35d0.txt",
+      "errors": [
+        "line 1: expected 5 values, got 25",
+        "line 2: expected 5 values, got 23",
+        "line 3: expected 5 values, got 29",
+        "line 4: expected 5 values, got 33",
+        "line 5: expected 5 values, got 41",
+        "line 6: expected 5 values, got 57",
+        "line 7: expected 5 values, got 39",
+        "line 8: expected 5 values, got 31"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/images/WIKI-Apple-Tree-e1329914040821_jpg.rf.6d4a03b6c1f400c156a573e49552aecb.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/labels/WIKI-Apple-Tree-e1329914040821_jpg.rf.6d4a03b6c1f400c156a573e49552aecb.txt",
+      "errors": [
+        "line 24: expected 5 values, got 55",
+        "line 25: expected 5 values, got 33",
+        "line 26: expected 5 values, got 27"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/images/apple-1647858_960_720_jpg.rf.20154369ef7743dccfde3124817ac7dd.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/labels/apple-1647858_960_720_jpg.rf.20154369ef7743dccfde3124817ac7dd.txt",
+      "errors": [
+        "line 7: expected 5 values, got 45",
+        "line 8: expected 5 values, got 49"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/images/apple-1663343_1920_jpg.rf.27396196f2f88bffd9fca65e2034b320.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/labels/apple-1663343_1920_jpg.rf.27396196f2f88bffd9fca65e2034b320.txt",
+      "errors": [
+        "line 2: expected 5 values, got 33",
+        "line 3: expected 5 values, got 19",
+        "line 4: expected 5 values, got 27"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/images/apple-2076435_960_720_jpg.rf.287e8456d5f15062e120f3a3d39da83b.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/labels/apple-2076435_960_720_jpg.rf.287e8456d5f15062e120f3a3d39da83b.txt",
+      "errors": [
+        "line 8: expected 5 values, got 29",
+        "line 9: expected 5 values, got 21",
+        "line 10: expected 5 values, got 19"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/images/apple-byKapa65-PIXABAY-1000x800-wgcLabelJonagold_jpg.rf.e83603ee7eb93432441803f7d55a876f.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/labels/apple-byKapa65-PIXABAY-1000x800-wgcLabelJonagold_jpg.rf.e83603ee7eb93432441803f7d55a876f.txt",
+      "errors": [
+        "line 1: expected 5 values, got 65"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/images/apple-tree-2-_jpg.rf.52760e1a20672236b236f4871680452c.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/labels/apple-tree-2-_jpg.rf.52760e1a20672236b236f4871680452c.txt",
+      "errors": [
+        "line 2: expected 5 values, got 35",
+        "line 3: expected 5 values, got 35",
+        "line 4: expected 5 values, got 33",
+        "line 5: expected 5 values, got 27",
+        "line 6: expected 5 values, got 33",
+        "line 7: expected 5 values, got 17"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/images/apple-tree-2_jpg.rf.e06cf23e203c7e3f48c50107fd43605d.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/labels/apple-tree-2_jpg.rf.e06cf23e203c7e3f48c50107fd43605d.txt",
+      "errors": [
+        "line 1: expected 5 values, got 55",
+        "line 2: expected 5 values, got 71",
+        "line 3: expected 5 values, got 61",
+        "line 4: expected 5 values, got 65",
+        "line 5: expected 5 values, got 83",
+        "line 6: expected 5 values, got 47"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/images/apple-tree-380196_960_720_jpg.rf.b7d8de80050bf7b8bf9c4275a6f001d8.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/labels/apple-tree-380196_960_720_jpg.rf.b7d8de80050bf7b8bf9c4275a6f001d8.txt",
+      "errors": [
+        "line 4: expected 5 values, got 35",
+        "line 5: expected 5 values, got 49",
+        "line 6: expected 5 values, got 53",
+        "line 7: expected 5 values, got 17"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/images/apple-tree-at-tangmarg-kashmir_jpg.rf.a222f111a9f5b488d6aa78ed8ad02e67.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/labels/apple-tree-at-tangmarg-kashmir_jpg.rf.a222f111a9f5b488d6aa78ed8ad02e67.txt",
+      "errors": [
+        "line 1: expected 5 values, got 35",
+        "line 2: expected 5 values, got 35",
+        "line 3: expected 5 values, got 35",
+        "line 4: expected 5 values, got 35",
+        "line 5: expected 5 values, got 29"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/images/apple-tree-fuji_UK_500_0002833_jpg.rf.ce3effde3c1895ceaa2dcc8961d6da9b.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/labels/apple-tree-fuji_UK_500_0002833_jpg.rf.ce3effde3c1895ceaa2dcc8961d6da9b.txt",
+      "errors": [
+        "line 1: expected 5 values, got 43",
+        "line 2: expected 5 values, got 49",
+        "line 3: expected 5 values, got 61",
+        "line 4: expected 5 values, got 41"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/images/apple-tree-gdf778b210_1920_jpg.rf.a78a0d3956fd5d264b0c9828f6900daf.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/labels/apple-tree-gdf778b210_1920_jpg.rf.a78a0d3956fd5d264b0c9828f6900daf.txt",
+      "errors": [
+        "line 1: expected 5 values, got 51",
+        "line 2: expected 5 values, got 41",
+        "line 3: expected 5 values, got 43",
+        "line 4: expected 5 values, got 43",
+        "line 5: expected 5 values, got 39"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/images/apple-tree-pr-0119_jpg.rf.5a4d7e44023b552793d9711fa4d7d6ae.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/labels/apple-tree-pr-0119_jpg.rf.5a4d7e44023b552793d9711fa4d7d6ae.txt",
+      "errors": [
+        "line 3: expected 5 values, got 69",
+        "line 4: expected 5 values, got 75"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/images/apple-tree_jpg.rf.d3ef4b5ea823325fcab7a4b0d79ae29c.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/labels/apple-tree_jpg.rf.d3ef4b5ea823325fcab7a4b0d79ae29c.txt",
+      "errors": [
+        "line 1: expected 5 values, got 55",
+        "line 2: expected 5 values, got 57",
+        "line 3: expected 5 values, got 67",
+        "line 4: expected 5 values, got 83"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/images/apple7_jpg.rf.1a366c51a17c5b3a741fc123974ff28c.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/labels/apple7_jpg.rf.1a366c51a17c5b3a741fc123974ff28c.txt",
+      "errors": [
+        "line 1: expected 5 values, got 35",
+        "line 2: expected 5 values, got 41",
+        "line 3: expected 5 values, got 49",
+        "line 4: expected 5 values, got 43",
+        "line 5: expected 5 values, got 41",
+        "line 6: expected 5 values, got 37",
+        "line 9: expected 5 values, got 23",
+        "line 10: expected 5 values, got 25",
+        "line 11: expected 5 values, got 15",
+        "line 12: expected 5 values, got 13",
+        "line 13: expected 5 values, got 27",
+        "line 14: expected 5 values, got 35",
+        "line 15: expected 5 values, got 19"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/images/apple_tree__the_golan_heights_by_itzikgur-d3g5vxx_jpg.rf.f6b7b05ef5e37246618ad2b89a60b9dd.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/labels/apple_tree__the_golan_heights_by_itzikgur-d3g5vxx_jpg.rf.f6b7b05ef5e37246618ad2b89a60b9dd.txt",
+      "errors": [
+        "line 1: expected 5 values, got 21"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/images/apples-on-a-tree_144627-2096_jpg.rf.09568a6c7d527241116420dd2dd0f4f4.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/labels/apples-on-a-tree_144627-2096_jpg.rf.09568a6c7d527241116420dd2dd0f4f4.txt",
+      "errors": [
+        "line 1: expected 5 values, got 35",
+        "line 2: expected 5 values, got 43",
+        "line 3: expected 5 values, got 39",
+        "line 4: expected 5 values, got 35",
+        "line 5: expected 5 values, got 15"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/images/apples_jpg.rf.2156b8d1eb8224a93b15fff9ec271502.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/labels/apples_jpg.rf.2156b8d1eb8224a93b15fff9ec271502.txt",
+      "errors": [
+        "line 2: expected 5 values, got 47",
+        "line 3: expected 5 values, got 41",
+        "line 4: expected 5 values, got 41",
+        "line 5: expected 5 values, got 35",
+        "line 6: expected 5 values, got 59",
+        "line 7: expected 5 values, got 25"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/images/bPVJ77jYpnu3J3m8CxGq8e3S0kivmMljQp6YMAXA_jpg.rf.2fb931655a046d756ea3cdc20c99edbe.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/labels/bPVJ77jYpnu3J3m8CxGq8e3S0kivmMljQp6YMAXA_jpg.rf.2fb931655a046d756ea3cdc20c99edbe.txt",
+      "errors": [
+        "line 1: expected 5 values, got 37",
+        "line 2: expected 5 values, got 31",
+        "line 3: expected 5 values, got 35",
+        "line 4: expected 5 values, got 27",
+        "line 5: expected 5 values, got 43",
+        "line 6: expected 5 values, got 29",
+        "line 8: expected 5 values, got 31"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/images/d471dd3a35104699e4a62a61deb5b0f4_png.rf.0543257aef7df9090a8c379bb87af93f.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/labels/d471dd3a35104699e4a62a61deb5b0f4_png.rf.0543257aef7df9090a8c379bb87af93f.txt",
+      "errors": [
+        "line 26: expected 5 values, got 19",
+        "line 27: expected 5 values, got 19",
+        "line 33: expected 5 values, got 17"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/images/freshorange-31-_jpg.rf.ec420a78a2b95c3c6e959a1c7d7025b0.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/labels/freshorange-31-_jpg.rf.ec420a78a2b95c3c6e959a1c7d7025b0.txt",
+      "errors": [
+        "line 1: expected 5 values, got 23",
+        "line 2: expected 5 values, got 13",
+        "line 3: expected 5 values, got 11",
+        "line 4: expected 5 values, got 17",
+        "line 5: expected 5 values, got 15",
+        "line 6: expected 5 values, got 19",
+        "line 7: expected 5 values, got 25",
+        "line 8: expected 5 values, got 19",
+        "line 9: expected 5 values, got 11",
+        "line 10: expected 5 values, got 19",
+        "line 11: expected 5 values, got 19",
+        "line 12: expected 5 values, got 15"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/images/freshorange-41-_jpg.rf.156baf5e85fe4f0c0b60b7d360835017.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/labels/freshorange-41-_jpg.rf.156baf5e85fe4f0c0b60b7d360835017.txt",
+      "errors": [
+        "line 1: expected 5 values, got 35",
+        "line 2: expected 5 values, got 17",
+        "line 3: expected 5 values, got 25"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/images/fruit-2689952_1920-web_jpg.rf.893b4fab1c834a172764dd58300545ba.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/labels/fruit-2689952_1920-web_jpg.rf.893b4fab1c834a172764dd58300545ba.txt",
+      "errors": [
+        "line 2: expected 5 values, got 69"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/images/image-asset_jpg.rf.ac0050a05b14a435b8255f8851bf9f0f.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/labels/image-asset_jpg.rf.ac0050a05b14a435b8255f8851bf9f0f.txt",
+      "errors": [
+        "line 2: expected 5 values, got 43"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/images/istockphoto-1001961744-612x612_jpg.rf.198bc351167fd36801e4015388779b2a.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/labels/istockphoto-1001961744-612x612_jpg.rf.198bc351167fd36801e4015388779b2a.txt",
+      "errors": [
+        "line 1: expected 5 values, got 65"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/images/istockphoto-1008884990-612x612_jpg.rf.932d05042f10109f7a4cafbeadc0769c.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/labels/istockphoto-1008884990-612x612_jpg.rf.932d05042f10109f7a4cafbeadc0769c.txt",
+      "errors": [
+        "line 1: expected 5 values, got 25"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/images/istockphoto-1032473568-612x612_jpg.rf.d3614113d5f234f1e59b76cde23db1c0.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/labels/istockphoto-1032473568-612x612_jpg.rf.d3614113d5f234f1e59b76cde23db1c0.txt",
+      "errors": [
+        "line 1: expected 5 values, got 19",
+        "line 2: expected 5 values, got 21",
+        "line 3: expected 5 values, got 31",
+        "line 4: expected 5 values, got 23"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/images/istockphoto-104336496-612x612_jpg.rf.4bf618b9680a6209a576752d000270b8.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/labels/istockphoto-104336496-612x612_jpg.rf.4bf618b9680a6209a576752d000270b8.txt",
+      "errors": [
+        "line 1: expected 5 values, got 89"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/images/istockphoto-1142656967-612x612_jpg.rf.dc082a3f30335f6fd0aa331aef2cb59b.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/labels/istockphoto-1142656967-612x612_jpg.rf.dc082a3f30335f6fd0aa331aef2cb59b.txt",
+      "errors": [
+        "line 1: expected 5 values, got 37",
+        "line 2: expected 5 values, got 37",
+        "line 3: expected 5 values, got 35",
+        "line 4: expected 5 values, got 33"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/images/istockphoto-115518394-612x612_jpg.rf.d6aab3e6391006ea224eb4f984bdfc7c.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/labels/istockphoto-115518394-612x612_jpg.rf.d6aab3e6391006ea224eb4f984bdfc7c.txt",
+      "errors": [
+        "line 1: expected 5 values, got 59",
+        "line 2: expected 5 values, got 47"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/images/istockphoto-1190581289-612x612_jpg.rf.cf91910308dbc29a89fdab1c09509ec0.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/labels/istockphoto-1190581289-612x612_jpg.rf.cf91910308dbc29a89fdab1c09509ec0.txt",
+      "errors": [
+        "line 7: expected 5 values, got 29"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/images/istockphoto-1257599239-612x612_jpg.rf.49db52ebd73f2753a0e877be42ac7c0d.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/labels/istockphoto-1257599239-612x612_jpg.rf.49db52ebd73f2753a0e877be42ac7c0d.txt",
+      "errors": [
+        "line 1: expected 5 values, got 43",
+        "line 2: expected 5 values, got 43"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/images/istockphoto-1279143647-612x612_jpg.rf.37bb078be370def0ed50e9718ce3258f.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/labels/istockphoto-1279143647-612x612_jpg.rf.37bb078be370def0ed50e9718ce3258f.txt",
+      "errors": [
+        "line 1: expected 5 values, got 47",
+        "line 2: expected 5 values, got 45",
+        "line 3: expected 5 values, got 39",
+        "line 4: expected 5 values, got 45",
+        "line 5: expected 5 values, got 35",
+        "line 6: expected 5 values, got 37"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/images/istockphoto-1339473436-612x612_jpg.rf.8e26a429ea456d65dab1f676120ff85e.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/labels/istockphoto-1339473436-612x612_jpg.rf.8e26a429ea456d65dab1f676120ff85e.txt",
+      "errors": [
+        "line 1: expected 5 values, got 41"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/images/istockphoto-1361241185-612x612_jpg.rf.4a0eacd391d608c90baebd019a0d7cda.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/labels/istockphoto-1361241185-612x612_jpg.rf.4a0eacd391d608c90baebd019a0d7cda.txt",
+      "errors": [
+        "line 1: expected 5 values, got 67"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/images/istockphoto-1376075453-612x612_jpg.rf.e0aa7109a2858b9ed687da97b5f79cae.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/labels/istockphoto-1376075453-612x612_jpg.rf.e0aa7109a2858b9ed687da97b5f79cae.txt",
+      "errors": [
+        "line 1: expected 5 values, got 35",
+        "line 2: expected 5 values, got 33",
+        "line 3: expected 5 values, got 33"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/images/istockphoto-1400108206-612x612_jpg.rf.ba9925aa9cfa652c21bdc4a477d4e235.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/labels/istockphoto-1400108206-612x612_jpg.rf.ba9925aa9cfa652c21bdc4a477d4e235.txt",
+      "errors": [
+        "line 1: expected 5 values, got 69"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/images/istockphoto-1414998242-612x612_jpg.rf.e48ff6796778f268a867a189d2c570d8.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/labels/istockphoto-1414998242-612x612_jpg.rf.e48ff6796778f268a867a189d2c570d8.txt",
+      "errors": [
+        "line 1: expected 5 values, got 35",
+        "line 2: expected 5 values, got 39",
+        "line 3: expected 5 values, got 33"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/images/istockphoto-1439436349-612x612_jpg.rf.512088ac2bdfb31eaf9161364ddd3400.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/labels/istockphoto-1439436349-612x612_jpg.rf.512088ac2bdfb31eaf9161364ddd3400.txt",
+      "errors": [
+        "line 1: expected 5 values, got 71"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/images/istockphoto-1473676063-612x612_jpg.rf.4cda62bc7f1fb6469b1820ba15529211.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/labels/istockphoto-1473676063-612x612_jpg.rf.4cda62bc7f1fb6469b1820ba15529211.txt",
+      "errors": [
+        "line 1: expected 5 values, got 35",
+        "line 2: expected 5 values, got 33",
+        "line 3: expected 5 values, got 37",
+        "line 4: expected 5 values, got 33",
+        "line 5: expected 5 values, got 31",
+        "line 6: expected 5 values, got 35",
+        "line 7: expected 5 values, got 29",
+        "line 8: expected 5 values, got 33",
+        "line 9: expected 5 values, got 35",
+        "line 10: expected 5 values, got 31",
+        "line 11: expected 5 values, got 33",
+        "line 12: expected 5 values, got 27"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/images/istockphoto-147642614-612x612_jpg.rf.95a54fc8e411211047f5852c9af06dc1.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/labels/istockphoto-147642614-612x612_jpg.rf.95a54fc8e411211047f5852c9af06dc1.txt",
+      "errors": [
+        "line 1: expected 5 values, got 55",
+        "line 2: expected 5 values, got 53",
+        "line 3: expected 5 values, got 53"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/images/istockphoto-157673365-612x612_jpg.rf.4ee8911dc650074777d940d113b4caa6.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/labels/istockphoto-157673365-612x612_jpg.rf.4ee8911dc650074777d940d113b4caa6.txt",
+      "errors": [
+        "line 1: expected 5 values, got 97"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/images/istockphoto-1587441301-612x612_jpg.rf.1e83c66e314d37d42ef4e05379648857.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/labels/istockphoto-1587441301-612x612_jpg.rf.1e83c66e314d37d42ef4e05379648857.txt",
+      "errors": [
+        "line 1: expected 5 values, got 47"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/images/istockphoto-183387755-612x612_jpg.rf.02bca7f10723f5aa1a5e38dcc66a1795.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/labels/istockphoto-183387755-612x612_jpg.rf.02bca7f10723f5aa1a5e38dcc66a1795.txt",
+      "errors": [
+        "line 1: expected 5 values, got 71"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/images/istockphoto-184276818-612x612_jpg.rf.0ceaf5bdfecb011f213e88167b893576.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/labels/istockphoto-184276818-612x612_jpg.rf.0ceaf5bdfecb011f213e88167b893576.txt",
+      "errors": [
+        "line 1: expected 5 values, got 81"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/images/istockphoto-185284489-612x612_jpg.rf.a507f9dccba9bf47650ae682726d172c.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/labels/istockphoto-185284489-612x612_jpg.rf.a507f9dccba9bf47650ae682726d172c.txt",
+      "errors": [
+        "line 1: expected 5 values, got 85"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/images/istockphoto-186117550-170667a_jpg.rf.0b99c68619795a2b8455d697219462b2.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/labels/istockphoto-186117550-170667a_jpg.rf.0b99c68619795a2b8455d697219462b2.txt",
+      "errors": [
+        "line 1: expected 5 values, got 37",
+        "line 2: expected 5 values, got 33"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/images/istockphoto-2124845368-612x612_jpg.rf.1460a309d246d3e01ca5cace42468485.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/labels/istockphoto-2124845368-612x612_jpg.rf.1460a309d246d3e01ca5cace42468485.txt",
+      "errors": [
+        "line 1: expected 5 values, got 35",
+        "line 2: expected 5 values, got 35",
+        "line 3: expected 5 values, got 35",
+        "line 4: expected 5 values, got 37",
+        "line 5: expected 5 values, got 35",
+        "line 6: expected 5 values, got 33",
+        "line 7: expected 5 values, got 37",
+        "line 8: expected 5 values, got 41"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/images/istockphoto-478157668-612x612_jpg.rf.d8646ae0660e7527274354e00d4489a8.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/labels/istockphoto-478157668-612x612_jpg.rf.d8646ae0660e7527274354e00d4489a8.txt",
+      "errors": [
+        "line 1: expected 5 values, got 35",
+        "line 2: expected 5 values, got 31",
+        "line 3: expected 5 values, got 35",
+        "line 4: expected 5 values, got 35",
+        "line 5: expected 5 values, got 31",
+        "line 6: expected 5 values, got 35",
+        "line 7: expected 5 values, got 41",
+        "line 8: expected 5 values, got 39",
+        "line 9: expected 5 values, got 39",
+        "line 10: expected 5 values, got 31",
+        "line 11: expected 5 values, got 41"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/images/istockphoto-518802854-612x612_jpg.rf.2d75b96892993ecb869aafe8bf18347a.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/labels/istockphoto-518802854-612x612_jpg.rf.2d75b96892993ecb869aafe8bf18347a.txt",
+      "errors": [
+        "line 1: expected 5 values, got 43",
+        "line 2: expected 5 values, got 51",
+        "line 3: expected 5 values, got 53",
+        "line 4: expected 5 values, got 45"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/images/istockphoto-629734762-612x612_jpg.rf.16624b31b7b0a486b011f3f2fe9c2dde.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/labels/istockphoto-629734762-612x612_jpg.rf.16624b31b7b0a486b011f3f2fe9c2dde.txt",
+      "errors": [
+        "line 1: expected 5 values, got 81"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/images/istockphoto-801955462-612x612_jpg.rf.be9dbd6068afcecc93031444ae46d4ce.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/labels/istockphoto-801955462-612x612_jpg.rf.be9dbd6068afcecc93031444ae46d4ce.txt",
+      "errors": [
+        "line 1: expected 5 values, got 39",
+        "line 2: expected 5 values, got 39",
+        "line 3: expected 5 values, got 35"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/images/istockphoto-867775008-612x612_jpg.rf.acd6587e0207400677950eb3b1ae4c81.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/labels/istockphoto-867775008-612x612_jpg.rf.acd6587e0207400677950eb3b1ae4c81.txt",
+      "errors": [
+        "line 1: expected 5 values, got 43",
+        "line 2: expected 5 values, got 45"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/images/istockphoto-900840120-612x612_jpg.rf.4747627509a2f553299f4d43c0005600.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/labels/istockphoto-900840120-612x612_jpg.rf.4747627509a2f553299f4d43c0005600.txt",
+      "errors": [
+        "line 1: expected 5 values, got 39",
+        "line 2: expected 5 values, got 35"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/images/istockphoto-906390546-612x612_jpg.rf.a6b7ce52e7e6a9b88dd3d9dfcfcdf390.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/labels/istockphoto-906390546-612x612_jpg.rf.a6b7ce52e7e6a9b88dd3d9dfcfcdf390.txt",
+      "errors": [
+        "line 1: expected 5 values, got 79"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/images/istockphoto-92280636-612x612_jpg.rf.b5c725c9f24c2237a1a9f0f4d28b8be9.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/labels/istockphoto-92280636-612x612_jpg.rf.b5c725c9f24c2237a1a9f0f4d28b8be9.txt",
+      "errors": [
+        "line 1: expected 5 values, got 55",
+        "line 2: expected 5 values, got 51"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/images/istockphoto-928024892-612x612_jpg.rf.55cfcf7fe3a72a99e8fa2b6f46de06e6.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/labels/istockphoto-928024892-612x612_jpg.rf.55cfcf7fe3a72a99e8fa2b6f46de06e6.txt",
+      "errors": [
+        "line 1: expected 5 values, got 35",
+        "line 2: expected 5 values, got 45"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/images/istockphoto-976851866-612x612_jpg.rf.47060b38eec4c1ebcbfd96b9f0c73e45.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/labels/istockphoto-976851866-612x612_jpg.rf.47060b38eec4c1ebcbfd96b9f0c73e45.txt",
+      "errors": [
+        "line 1: expected 5 values, got 31",
+        "line 2: expected 5 values, got 37",
+        "line 3: expected 5 values, got 33",
+        "line 4: expected 5 values, got 31",
+        "line 5: expected 5 values, got 29",
+        "line 6: expected 5 values, got 25",
+        "line 7: expected 5 values, got 25",
+        "line 8: expected 5 values, got 27",
+        "line 9: expected 5 values, got 25",
+        "line 10: expected 5 values, got 39"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/images/jonagold_jpg.rf.ed162bf8328ccf5fc213f68ba342b919.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/train/labels/jonagold_jpg.rf.ed162bf8328ccf5fc213f68ba342b919.txt",
+      "errors": [
+        "line 1: expected 5 values, got 55",
+        "line 2: expected 5 values, got 61",
+        "line 4: expected 5 values, got 39"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/valid/images/5174-960x960_jpg.rf.4f258cb322f161d83348ecb05155c841.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/valid/labels/5174-960x960_jpg.rf.4f258cb322f161d83348ecb05155c841.txt",
+      "errors": [
+        "line 1: expected 5 values, got 93",
+        "line 2: expected 5 values, got 75"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/valid/images/84_jpg.rf.3cbcb42d43cf9b73ccbbc2d9523ea578.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/valid/labels/84_jpg.rf.3cbcb42d43cf9b73ccbbc2d9523ea578.txt",
+      "errors": [
+        "line 1: expected 5 values, got 19",
+        "line 2: expected 5 values, got 19",
+        "line 3: expected 5 values, got 19",
+        "line 4: expected 5 values, got 21",
+        "line 5: expected 5 values, got 19",
+        "line 6: expected 5 values, got 19",
+        "line 7: expected 5 values, got 19",
+        "line 8: expected 5 values, got 15",
+        "line 9: expected 5 values, got 31",
+        "line 10: expected 5 values, got 19",
+        "line 11: expected 5 values, got 21",
+        "line 12: expected 5 values, got 17",
+        "line 13: expected 5 values, got 25",
+        "line 14: expected 5 values, got 19"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/valid/images/9-25-12-010_jpg.rf.6ef1cd8fcfbeb3246d07ce244b0f069c.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/valid/labels/9-25-12-010_jpg.rf.6ef1cd8fcfbeb3246d07ce244b0f069c.txt",
+      "errors": [
+        "line 1: expected 5 values, got 35",
+        "line 2: expected 5 values, got 21",
+        "line 3: expected 5 values, got 51"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/valid/images/Apple-tree-Pictures_jpg.rf.ac27870ad05fd02f8635c868dbdd64a5.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/valid/labels/Apple-tree-Pictures_jpg.rf.ac27870ad05fd02f8635c868dbdd64a5.txt",
+      "errors": [
+        "line 3: expected 5 values, got 61",
+        "line 6: expected 5 values, got 39"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/valid/images/Apple-tree-Wallpaper_jpg.rf.794f0002f2f9e1c35e7318a7b767e0ba.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/valid/labels/Apple-tree-Wallpaper_jpg.rf.794f0002f2f9e1c35e7318a7b767e0ba.txt",
+      "errors": [
+        "line 1: expected 5 values, got 37",
+        "line 2: expected 5 values, got 43",
+        "line 4: expected 5 values, got 41",
+        "line 5: expected 5 values, got 49"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/valid/images/Apples-In-Tree-1-_jpg.rf.2362d267db42ae760df1f8f9233ac701.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/valid/labels/Apples-In-Tree-1-_jpg.rf.2362d267db42ae760df1f8f9233ac701.txt",
+      "errors": [
+        "line 7: expected 5 values, got 37",
+        "line 8: expected 5 values, got 35",
+        "line 9: expected 5 values, got 21",
+        "line 10: expected 5 values, got 41"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/valid/images/Apples_Closeup_Red_492973_jpg.rf.5f5ea6b3eddc8a54b408864aa46b555d.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/valid/labels/Apples_Closeup_Red_492973_jpg.rf.5f5ea6b3eddc8a54b408864aa46b555d.txt",
+      "errors": [
+        "line 1: expected 5 values, got 37",
+        "line 2: expected 5 values, got 49",
+        "line 3: expected 5 values, got 45",
+        "line 4: expected 5 values, got 45",
+        "line 5: expected 5 values, got 45",
+        "line 6: expected 5 values, got 45",
+        "line 7: expected 5 values, got 37",
+        "line 8: expected 5 values, got 43",
+        "line 9: expected 5 values, got 35"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/valid/images/Green-Apple-on-Tree_jpg.rf.3f224b1c33d618e6a00abc57e77a831d.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/valid/labels/Green-Apple-on-Tree_jpg.rf.3f224b1c33d618e6a00abc57e77a831d.txt",
+      "errors": [
+        "line 1: expected 5 values, got 131",
+        "line 2: expected 5 values, got 103",
+        "line 3: expected 5 values, got 79",
+        "line 4: expected 5 values, got 55",
+        "line 5: expected 5 values, got 59",
+        "line 6: expected 5 values, got 89",
+        "line 7: expected 5 values, got 121"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/valid/images/IMG_4897_blog_jpg.rf.7aec9184a93792bd1228be3fc89ba7ba.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/valid/labels/IMG_4897_blog_jpg.rf.7aec9184a93792bd1228be3fc89ba7ba.txt",
+      "errors": [
+        "line 2: expected 5 values, got 19",
+        "line 3: expected 5 values, got 23",
+        "line 4: expected 5 values, got 21",
+        "line 5: expected 5 values, got 19",
+        "line 6: expected 5 values, got 19",
+        "line 7: expected 5 values, got 19",
+        "line 34: expected 5 values, got 59"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/valid/images/Jonagold-apple-on-the-tree-e1506025812836_jpg.rf.ec833f6d1c50dfaa2fe022a7f3be118a.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/valid/labels/Jonagold-apple-on-the-tree-e1506025812836_jpg.rf.ec833f6d1c50dfaa2fe022a7f3be118a.txt",
+      "errors": [
+        "line 1: expected 5 values, got 85"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/valid/images/apple-tree-07_jpg.rf.aa688cf643664d45b321df6bcfdc4084.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/valid/labels/apple-tree-07_jpg.rf.aa688cf643664d45b321df6bcfdc4084.txt",
+      "errors": [
+        "line 6: expected 5 values, got 41",
+        "line 7: expected 5 values, got 47"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/valid/images/apple-tree-closeup-big-59430cd45f9b58d58aba34a1_jpg.rf.995cdf1aaff178976b9e23d2c587fb42.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/valid/labels/apple-tree-closeup-big-59430cd45f9b58d58aba34a1_jpg.rf.995cdf1aaff178976b9e23d2c587fb42.txt",
+      "errors": [
+        "line 4: expected 5 values, got 39",
+        "line 5: expected 5 values, got 39",
+        "line 6: expected 5 values, got 35",
+        "line 7: expected 5 values, got 33",
+        "line 8: expected 5 values, got 35",
+        "line 9: expected 5 values, got 19",
+        "line 10: expected 5 values, got 37",
+        "line 11: expected 5 values, got 25"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/valid/images/freshorange-15-_jpg.rf.087c95d56fd4230838d149aa3b8f0410.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/valid/labels/freshorange-15-_jpg.rf.087c95d56fd4230838d149aa3b8f0410.txt",
+      "errors": [
+        "line 1: expected 5 values, got 27",
+        "line 2: expected 5 values, got 29",
+        "line 3: expected 5 values, got 35",
+        "line 4: expected 5 values, got 21",
+        "line 5: expected 5 values, got 21",
+        "line 6: expected 5 values, got 21",
+        "line 7: expected 5 values, got 19",
+        "line 8: expected 5 values, got 23",
+        "line 9: expected 5 values, got 19"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/valid/images/freshorange-37-_jpg.rf.9dd8ace6133fb65b49ad52d4dea715a3.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/valid/labels/freshorange-37-_jpg.rf.9dd8ace6133fb65b49ad52d4dea715a3.txt",
+      "errors": [
+        "line 1: expected 5 values, got 35"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/valid/images/img_2154_jpg.rf.946e6aa8dfbd8acb786c64bf23254da2.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/valid/labels/img_2154_jpg.rf.946e6aa8dfbd8acb786c64bf23254da2.txt",
+      "errors": [
+        "line 8: expected 5 values, got 37",
+        "line 9: expected 5 values, got 31",
+        "line 10: expected 5 values, got 35"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/valid/images/istockphoto-1058241246-612x612_jpg.rf.5515c9bff39f716c26544b4da678a78e.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/valid/labels/istockphoto-1058241246-612x612_jpg.rf.5515c9bff39f716c26544b4da678a78e.txt",
+      "errors": [
+        "line 1: expected 5 values, got 35",
+        "line 2: expected 5 values, got 37",
+        "line 3: expected 5 values, got 31",
+        "line 4: expected 5 values, got 31",
+        "line 5: expected 5 values, got 29",
+        "line 6: expected 5 values, got 33",
+        "line 7: expected 5 values, got 33",
+        "line 8: expected 5 values, got 37",
+        "line 9: expected 5 values, got 33",
+        "line 10: expected 5 values, got 29",
+        "line 11: expected 5 values, got 31",
+        "line 12: expected 5 values, got 29"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/valid/images/istockphoto-1168222932-612x612_jpg.rf.7609a984b82ef26d2211e50e50b71810.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/valid/labels/istockphoto-1168222932-612x612_jpg.rf.7609a984b82ef26d2211e50e50b71810.txt",
+      "errors": [
+        "line 1: expected 5 values, got 35",
+        "line 2: expected 5 values, got 37"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/valid/images/istockphoto-1338411615-612x612_jpg.rf.bbf3bf605cca9cd11860e1e2b723ef60.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/valid/labels/istockphoto-1338411615-612x612_jpg.rf.bbf3bf605cca9cd11860e1e2b723ef60.txt",
+      "errors": [
+        "line 1: expected 5 values, got 31",
+        "line 2: expected 5 values, got 37",
+        "line 3: expected 5 values, got 33",
+        "line 4: expected 5 values, got 37",
+        "line 5: expected 5 values, got 33"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/valid/images/istockphoto-1345992701-612x612_jpg.rf.8f2b06b538a4c745a74c0a3c045caa90.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/valid/labels/istockphoto-1345992701-612x612_jpg.rf.8f2b06b538a4c745a74c0a3c045caa90.txt",
+      "errors": [
+        "line 16: expected 5 values, got 19"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/valid/images/istockphoto-1354815337-612x612_jpg.rf.ef2b4916c9f1a5c411e712f3bd6cc7e4.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/valid/labels/istockphoto-1354815337-612x612_jpg.rf.ef2b4916c9f1a5c411e712f3bd6cc7e4.txt",
+      "errors": [
+        "line 1: expected 5 values, got 41",
+        "line 2: expected 5 values, got 49"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/valid/images/istockphoto-1420539461-612x612_jpg.rf.ed47922ab46fd13a931b52f8d44282f3.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/valid/labels/istockphoto-1420539461-612x612_jpg.rf.ed47922ab46fd13a931b52f8d44282f3.txt",
+      "errors": [
+        "line 2: expected 5 values, got 31",
+        "line 3: expected 5 values, got 33",
+        "line 4: expected 5 values, got 25",
+        "line 5: expected 5 values, got 37",
+        "line 6: expected 5 values, got 31",
+        "line 7: expected 5 values, got 33",
+        "line 8: expected 5 values, got 27"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/valid/images/istockphoto-154360923-612x612_jpg.rf.3725fb2d57675d83ccb4629edd2f9373.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/valid/labels/istockphoto-154360923-612x612_jpg.rf.3725fb2d57675d83ccb4629edd2f9373.txt",
+      "errors": [
+        "line 1: expected 5 values, got 33",
+        "line 2: expected 5 values, got 29",
+        "line 3: expected 5 values, got 35",
+        "line 4: expected 5 values, got 37"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/valid/images/istockphoto-174648377-612x612_jpg.rf.3d4e100a7f5f7c8170fd096428ee9c08.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/valid/labels/istockphoto-174648377-612x612_jpg.rf.3d4e100a7f5f7c8170fd096428ee9c08.txt",
+      "errors": [
+        "line 1: expected 5 values, got 37",
+        "line 2: expected 5 values, got 33",
+        "line 3: expected 5 values, got 37"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/valid/images/istockphoto-175511480-612x612_jpg.rf.471ed64d9af898ed43a88c5ef7dbd6de.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/valid/labels/istockphoto-175511480-612x612_jpg.rf.471ed64d9af898ed43a88c5ef7dbd6de.txt",
+      "errors": [
+        "line 1: expected 5 values, got 51",
+        "line 2: expected 5 values, got 43"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/valid/images/istockphoto-185071735-612x612_jpg.rf.a61f0eaff8d01b263cc8341d41bd0653.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/valid/labels/istockphoto-185071735-612x612_jpg.rf.a61f0eaff8d01b263cc8341d41bd0653.txt",
+      "errors": [
+        "line 1: expected 5 values, got 79"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/valid/images/istockphoto-186329373-612x612_jpg.rf.85c337f175af4601483747ad4f0e3ec1.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/valid/labels/istockphoto-186329373-612x612_jpg.rf.85c337f175af4601483747ad4f0e3ec1.txt",
+      "errors": [
+        "line 2: expected 5 values, got 25",
+        "line 3: expected 5 values, got 23",
+        "line 4: expected 5 values, got 19",
+        "line 10: expected 5 values, got 17"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/valid/images/istockphoto-495878092-612x612_jpg.rf.97aa2c4addecc7b382b391534c8fae9c.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/valid/labels/istockphoto-495878092-612x612_jpg.rf.97aa2c4addecc7b382b391534c8fae9c.txt",
+      "errors": [
+        "line 1: expected 5 values, got 75"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/valid/images/istockphoto-529401513-612x612_jpg.rf.95b4b85b435a5e4b766a2dc5bb0fd05f.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/valid/labels/istockphoto-529401513-612x612_jpg.rf.95b4b85b435a5e4b766a2dc5bb0fd05f.txt",
+      "errors": [
+        "line 1: expected 5 values, got 59"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/valid/images/istockphoto-825600226-612x612_jpg.rf.90a7ab088f099f7fa032eb8968180f24.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/valid/labels/istockphoto-825600226-612x612_jpg.rf.90a7ab088f099f7fa032eb8968180f24.txt",
+      "errors": [
+        "line 1: expected 5 values, got 29",
+        "line 2: expected 5 values, got 29",
+        "line 3: expected 5 values, got 27",
+        "line 4: expected 5 values, got 19",
+        "line 5: expected 5 values, got 25",
+        "line 6: expected 5 values, got 25",
+        "line 7: expected 5 values, got 19",
+        "line 8: expected 5 values, got 25",
+        "line 9: expected 5 values, got 21",
+        "line 10: expected 5 values, got 23",
+        "line 11: expected 5 values, got 25",
+        "line 12: expected 5 values, got 23"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/valid/images/istockphoto-939145320-612x612_jpg.rf.285908de7ddbfeeb5b6bdf19f21c1f1c.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/valid/labels/istockphoto-939145320-612x612_jpg.rf.285908de7ddbfeeb5b6bdf19f21c1f1c.txt",
+      "errors": [
+        "line 1: expected 5 values, got 35",
+        "line 2: expected 5 values, got 31",
+        "line 3: expected 5 values, got 41"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/valid/images/jonagold_7_jpg.rf.0255e24cfea12e6a0efb9071ff20263e.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/valid/labels/jonagold_7_jpg.rf.0255e24cfea12e6a0efb9071ff20263e.txt",
+      "errors": [
+        "line 1: expected 5 values, got 61",
+        "line 2: expected 5 values, got 57",
+        "line 5: expected 5 values, got 63"
+      ]
+    },
+    {
+      "image": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/valid/images/red-delicious-apple_jpg.rf.7ece37f62551899267fe268ecc7170c4.jpg",
+      "annotation": "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset/valid/labels/red-delicious-apple_jpg.rf.7ece37f62551899267fe268ecc7170c4.txt",
+      "errors": [
+        "line 16: expected 5 values, got 45"
+      ]
+    }
+  ],
+  "checked_sources": [
+    "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/ingredients",
+    "/Users/impana/Documents/projects/Recipe generation chatbot/datasets/raw/multiclass-fruits-vegetables/extracted/AgricultureDataset"
+  ],
+  "class_names": null
+}

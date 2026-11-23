@@ -1,0 +1,149 @@
+{
+  "dataset_name": "Multi-cuisine development recipes",
+  "dataset_note": "Five original curated development drafts covering Chinese, Italian, Mexican, Thai, and Japanese cuisines. Recipes and timings are not externally verified. No nutrition data is provided.",
+  "attribution": "Visual Recipe Assistant project team — original development drafts",
+  "license": "Internal development draft; no public license assigned",
+  "recipes": [
+    {
+      "id": "multicuisine-chinese-vegetable-fried-rice-v1",
+      "name": "Chinese Vegetable Fried Rice",
+      "description": "A quick stir-fried rice with egg, vegetables, and soy sauce.",
+      "cuisine": "Chinese",
+      "meal_type": "main",
+      "preparation_time": 15,
+      "cooking_time": 10,
+      "servings": 2,
+      "difficulty": "easy",
+      "dietary_tags": {},
+      "ingredients": [
+        "2 cups cooked rice",
+        "2 eggs",
+        "1 medium carrot, diced",
+        "2 spring onions, sliced",
+        "1 tablespoon soy sauce",
+        "1 tablespoon cooking oil"
+      ],
+      "instructions": [
+        "Separate the cooked rice into loose grains; chill it first if it is freshly cooked and wet.",
+        "Beat the eggs. Heat a wok or wide pan, add a little cooking oil, and scramble the eggs until just set; transfer them to a plate.",
+        "Add a little more oil, then stir-fry the carrot until just tender.",
+        "Add the rice and stir-fry until hot. Return the egg, add soy sauce, and toss to combine.",
+        "Fold in the spring onions and serve hot."
+      ],
+      "source": "Original curated development recipe (unverified draft)"
+    },
+    {
+      "id": "multicuisine-italian-tomato-basil-pasta-v1",
+      "name": "Italian Tomato Basil Pasta",
+      "description": "Pasta tossed with a simple tomato, garlic, and basil sauce.",
+      "cuisine": "Italian",
+      "meal_type": "main",
+      "preparation_time": 10,
+      "cooking_time": 20,
+      "servings": 2,
+      "difficulty": "easy",
+      "dietary_tags": {},
+      "ingredients": [
+        "200 g pasta",
+        "300 g tomatoes, chopped",
+        "2 cloves garlic, minced",
+        "1 tablespoon olive oil",
+        "8 fresh basil leaves",
+        "salt, as needed"
+      ],
+      "instructions": [
+        "Cook the pasta in boiling salted water until just tender; reserve a small cup of pasta water before draining.",
+        "Warm the olive oil in a pan over medium-low heat and gently cook the garlic without browning it.",
+        "Add the tomatoes and simmer until softened and saucy, about 12 to 15 minutes.",
+        "Toss the drained pasta with the sauce, adding a splash of reserved pasta water if needed.",
+        "Tear in the basil leaves and serve."
+      ],
+      "source": "Original curated development recipe (unverified draft)"
+    },
+    {
+      "id": "multicuisine-mexican-black-bean-tacos-v1",
+      "name": "Mexican Black Bean Tacos",
+      "description": "Warm corn tortillas filled with seasoned black beans and fresh toppings.",
+      "cuisine": "Mexican",
+      "meal_type": "main",
+      "preparation_time": 15,
+      "cooking_time": 15,
+      "servings": 2,
+      "difficulty": "easy",
+      "dietary_tags": {},
+      "ingredients": [
+        "6 corn tortillas",
+        "1 1/2 cups cooked black beans",
+        "1/2 teaspoon cumin",
+        "1 small tomato, diced",
+        "1/4 onion, finely chopped",
+        "1 lime",
+        "1 tablespoon cooking oil",
+        "2 tablespoons coriander leaves (optional)"
+      ],
+      "instructions": [
+        "Warm a little cooking oil in a pan and stir in the cumin for about 30 seconds.",
+        "Add the cooked black beans with a small splash of water; warm gently and lightly mash some of the beans.",
+        "Warm the corn tortillas in a dry pan until pliable.",
+        "Fill each tortilla with beans, tomato, and onion. Finish with lime juice and coriander leaves if using."
+      ],
+      "source": "Original curated development recipe (unverified draft)"
+    },
+    {
+      "id": "multicuisine-thai-basil-tofu-v1",
+      "name": "Thai Basil Tofu Stir-Fry",
+      "description": "Crisp-edged tofu stir-fried with garlic, chili, soy sauce, and basil.",
+      "cuisine": "Thai",
+      "meal_type": "main",
+      "preparation_time": 15,
+      "cooking_time": 12,
+      "servings": 2,
+      "difficulty": "medium",
+      "dietary_tags": {},
+      "ingredients": [
+        "300 g tofu, firm, pressed and cubed",
+        "3 cloves garlic, minced",
+        "1 Thai chili, thinly sliced (optional)",
+        "1 tablespoon soy sauce",
+        "1 tablespoon cooking oil",
+        "1 cup Thai basil leaves"
+      ],
+      "instructions": [
+        "Pat the tofu dry. Heat the cooking oil in a wide pan over medium-high heat.",
+        "Cook the tofu in a single layer, turning it until several sides are lightly golden; transfer to a plate.",
+        "Add the garlic and optional chili to the pan and stir briefly until fragrant.",
+        "Return the tofu, add soy sauce, and toss until coated and hot.",
+        "Turn off the heat, fold in the Thai basil leaves until just wilted, and serve promptly."
+      ],
+      "source": "Original curated development recipe (unverified draft)"
+    },
+    {
+      "id": "multicuisine-japanese-kombu-miso-soup-v1",
+      "name": "Japanese Kombu Miso Soup",
+      "description": "A simple kombu broth with tofu, wakame, and miso.",
+      "cuisine": "Japanese",
+      "meal_type": "soup",
+      "preparation_time": 10,
+      "cooking_time": 15,
+      "servings": 2,
+      "difficulty": "easy",
+      "dietary_tags": {},
+      "ingredients": [
+        "3 cups water",
+        "1 piece kombu, about 5 cm",
+        "150 g tofu, soft, cubed",
+        "1 tablespoon wakame, dried",
+        "2 tablespoons miso paste",
+        "1 spring onion, thinly sliced"
+      ],
+      "instructions": [
+        "Soak the dried wakame in cool water until rehydrated, then drain.",
+        "Place the kombu in the measured water and warm slowly until steaming; remove the kombu before the water boils.",
+        "Add the tofu and rehydrated wakame and warm gently for several minutes; avoid a hard boil.",
+        "Put the miso paste in a small bowl, whisk in a ladle of hot broth until smooth, then stir it back into the pot off the heat.",
+        "Top with sliced spring onion and serve."
+      ],
+      "source": "Original curated development recipe (unverified draft)"
+    }
+  ]
+}
