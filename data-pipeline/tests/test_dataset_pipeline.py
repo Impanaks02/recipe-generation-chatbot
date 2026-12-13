@@ -94,3 +94,25 @@ def test_yolo_annotation_validation(tmp_path: Path) -> None:
 def test_dataset_summary_is_not_invented(tmp_path: Path) -> None:
     summary = dataset_summary(tmp_path)
     assert "datasets" in summary
+
+
+def test_consolidation_keeps_labels_for_split_images_layout(tmp_path: Path) -> None:
+    """Roboflow-style <split>/images + <split>/labels must carry labels through, with remapped class ids."""
+    from PIL import Image
+
+    from scripts.pipeline.consolidation import consolidate
+
+    source = tmp_path / "src" / "ds"
+    for split, color in (("train", "red"), ("valid", "blue")):
+        (source / split / "images").mkdir(parents=True)
+        (source / split / "labels").mkdir(parents=True)
+        Image.new("RGB", (16, 16), color).save(source / split / "images" / "a.jpg")
+        (source / split / "labels" / "a.txt").write_text("1 0.5 0.5 0.2 0.2\n")
+    (source / "data.yaml").write_text("names: ['Apple', 'Aubegine']\n")
+
+    result = consolidate(tmp_path / "src", tmp_path / "out")
+    assert result["names"] == ["apple", "brinjal"]  # misspelling folded into brinjal
+    for split in ("train", "valid"):
+        labels = list((tmp_path / "out" / "labels" / split).glob("*.txt"))
+        assert len(labels) == 1
+        assert labels[0].read_text().startswith("1 ")

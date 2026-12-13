@@ -138,3 +138,33 @@ def test_ingredient_normalizer_exact_canonical_alias_unknown_and_duplicates(db_s
     assert unknown.unresolved and unknown.canonical_name is None
     duplicates = normalizer.normalize_many(["capsicum", "bell pepper"])
     assert [item.canonical_name for item in duplicates] == ["capsicum", "capsicum"]
+
+
+def test_yolo_detections_convert_to_api_predictions(db_session: Session) -> None:
+    """Regression: the detector's BoundingBox is a different class from the API schema's."""
+    from app.ai.detection.detection_schema import BoundingBox, YoloDetection, YoloResult
+    from app.services.detection_service import DetectionService
+
+    db_session.add(Ingredient(canonical_name="tomato", category="vegetable"))
+    db_session.flush()
+    result = YoloResult(available=True, model_name="best.pt", model_version="x", detections=[
+        YoloDetection(class_name="tomato", confidence=0.8, bbox=BoundingBox(x1=1, y1=2, x2=30, y2=40)),
+    ])
+    predictions = DetectionService(db_session)._normalize_yolo(result)
+    assert predictions[0].canonical_name == "tomato"
+    assert predictions[0].bounding_box.x2 == 30
+
+
+def test_merge_predictions_collapses_duplicates_and_combines_sources():
+    from app.schemas.image_schema import IngredientPrediction as P
+    from app.services.detection_service import merge_predictions
+
+    boxes = [P(original_name="tomato", canonical_name="tomato", ingredient_id=1, confidence=c, source="yolo") for c in (0.5, 0.9, 0.6)]
+    vlm = [
+        P(original_name="Tomatoes", canonical_name="tomato", ingredient_id=1, confidence=0.7, source="vlm"),
+        P(original_name="oat milk", canonical_name=None, confidence=0.6, unresolved=True, source="vlm"),
+        P(original_name="Oat Milk", canonical_name=None, confidence=0.4, unresolved=True, source="vlm"),
+    ]
+    merged = merge_predictions(boxes + vlm)
+    assert [(m.canonical_name or m.original_name, m.count) for m in merged] == [("tomato", 4), ("oat milk", 2)]
+    assert merged[0].confidence == 0.9 and merged[0].source == "yolo+vlm"

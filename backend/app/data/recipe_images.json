@@ -1,0 +1,77 @@
+{
+  "Aloo Gobi": {
+    "credit": "Photo via Wikipedia: Aloo gobhi",
+    "credit_url": "https://en.wikipedia.org/wiki/Aloo_gobhi",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Aloo_Ghobi.jpg/330px-Aloo_Ghobi.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "Chana Masala": {
+    "credit": "Photo via Wikipedia: Chana masala",
+    "credit_url": "https://en.wikipedia.org/wiki/Chana_masala",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Chana_masala.jpg/330px-Chana_masala.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "Chinese Vegetable Fried Rice": {
+    "credit": "Photo via Wikipedia: Fried rice",
+    "credit_url": "https://en.wikipedia.org/wiki/Fried_rice",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Koh_Mak%2C_Thailand%2C_Fried_rice_with_seafood%2C_Thai_fried_rice.jpg/330px-Koh_Mak%2C_Thailand%2C_Fried_rice_with_seafood%2C_Thai_fried_rice.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "Italian Tomato Basil Pasta": {
+    "credit": "Photo via Wikipedia: Pasta al pomodoro",
+    "credit_url": "https://en.wikipedia.org/wiki/Pasta_al_pomodoro",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Spaghettata.JPG/330px-Spaghettata.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "Japanese Kombu Miso Soup": {
+    "credit": "Photo via Wikipedia: Miso soup",
+    "credit_url": "https://en.wikipedia.org/wiki/Miso_soup",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Miso_Soup_001.jpg/330px-Miso_Soup_001.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "Lemon Rice": {
+    "credit": "Photo via Wikipedia: Chitranna",
+    "credit_url": "https://en.wikipedia.org/wiki/Chitranna",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Chitranna_and_Payasa.jpg/330px-Chitranna_and_Payasa.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "Mexican Black Bean Tacos": {
+    "credit": "Photo via Wikipedia: Taco",
+    "credit_url": "https://en.wikipedia.org/wiki/Taco",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/001_Tacos_de_carnitas%2C_carne_asada_y_al_pastor.jpg/330px-001_Tacos_de_carnitas%2C_carne_asada_y_al_pastor.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "Palak Paneer": {
+    "credit": "Photo via Wikipedia: Palak paneer",
+    "credit_url": "https://en.wikipedia.org/wiki/Palak_paneer",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Palakpaneer_Rayagada_Odisha_0009.jpg/330px-Palakpaneer_Rayagada_Odisha_0009.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "Paneer Masala": {
+    "credit": "Photo via Wikipedia: Kadai paneer",
+    "credit_url": "https://en.wikipedia.org/wiki/Kadai_paneer",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Kadai_Paneer-Delhi-12.jpg/330px-Kadai_Paneer-Delhi-12.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "Quick Chole with Chole Masala": {
+    "credit": "Photo via Wikipedia: Chole bhature",
+    "credit_url": "https://en.wikipedia.org/wiki/Chole_bhature",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Chole_Bhature_from_Nagpur.JPG/330px-Chole_Bhature_from_Nagpur.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "Sambar": {
+    "credit": "Photo via Wikipedia: Sambar (dish)",
+    "credit_url": "https://en.wikipedia.org/wiki/Sambar_(dish)",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Pumpkin_sambar.JPG/330px-Pumpkin_sambar.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "Vegetable Biryani": {
+    "credit": "Photo via Wikipedia: Biryani",
+    "credit_url": "https://en.wikipedia.org/wiki/Biryani",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/%22Hyderabadi_Dum_Biryani%22.jpg/330px-%22Hyderabadi_Dum_Biryani%22.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "Vegetable Khichdi": {
+    "credit": "Photo via Wikipedia: Khichdi",
+    "credit_url": "https://en.wikipedia.org/wiki/Khichdi",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Dall_Khichdi.jpg/330px-Dall_Khichdi.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "Vegetable Pulao": {
+    "credit": "Photo via Wikipedia: Pilaf",
+    "credit_url": "https://en.wikipedia.org/wiki/Pilaf",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Afghan_Palo.jpg/330px-Afghan_Palo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "Vegetable Upma": {
+    "credit": "Photo via Wikipedia: Upma",
+    "credit_url": "https://en.wikipedia.org/wiki/Upma",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/A_photo_of_Upma.jpg/330px-A_photo_of_Upma.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  }
+}

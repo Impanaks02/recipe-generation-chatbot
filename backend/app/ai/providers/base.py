@@ -94,3 +94,18 @@ class RecipeLLM(Protocol):
     model_name: str
 
     async def generate(self, system_prompt: str, user_prompt: str, timeout_seconds: float | None = None) -> ProviderResult: ...
+
+
+# Failures where another model on the same provider may well succeed.
+FALLBACK_CATEGORIES = {
+    "provider_timeout", "provider_rate_limit", "provider_upstream", "provider_network", "provider_model_configuration",
+}
+
+
+def gemini_model_chain() -> list[str]:
+    """Primary Gemini model followed by the distinct fallback model, if one is configured."""
+    chain = [settings.GEMINI_MODEL]
+    fallback = settings.GEMINI_FALLBACK_MODEL.strip()
+    if fallback and fallback not in chain:
+        chain.append(fallback)
+    return chain

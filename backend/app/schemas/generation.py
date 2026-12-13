@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+from datetime import datetime
 from typing import Literal, Optional
 from uuid import UUID
 
@@ -95,6 +96,7 @@ class GenerationPreview(BaseModel):
 
 class GeneratedRecipeResponse(BaseModel):
     generation_id: UUID
+    language: str = "en"  # language of the displayed text; the validated recipe itself is English
     recipe_name: str
     description: str
     cuisine: Optional[str]
@@ -116,3 +118,22 @@ class GeneratedRecipeResponse(BaseModel):
 class RefineRequest(BaseModel):
     generation_id: UUID
     instructions: str = Field(min_length=1, max_length=1000)
+
+
+class GeneratedRecipeSummary(BaseModel):
+    """One row of a user's generation history."""
+
+    generation_id: UUID
+    recipe_name: str
+    description: str
+    cuisine: Optional[str] = None
+    servings: int
+    total_time: int
+    ingredient_names: list[str]
+    refined: bool  # produced by "refine this recipe" rather than a fresh request
+    created_at: datetime
+
+
+class GenerationHistoryPage(BaseModel):
+    items: list[GeneratedRecipeSummary]
+    total: int

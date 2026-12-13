@@ -9,6 +9,8 @@ from uuid import UUID
 from pydantic import ValidationError
 from sqlalchemy.orm import Session
 
+from app.ai.translation import translate_texts
+from app.services.generated_translation import localized_recipe_data
 from app.ai.generation.prompt_builder import SYSTEM_PROMPT, build_user_prompt
 from app.ai.generation.recipe_validator import RecipeValidationError, validate_and_annotate
 from app.ai.providers.base import (
@@ -26,8 +28,9 @@ logger = logging.getLogger(__name__)
 
 
 class RecipeGenerationService:
-    def __init__(self, db: Session):
+    def __init__(self, db: Session, user_id: UUID | None = None):
         self.db = db
+        self.user_id = user_id  # owner of any recipe this service saves (None = signed out)
 
     def preview(self, request: GenerationRequest) -> dict[str, object]:
         normalizer = IngredientNormalizer(self.db)
@@ -44,7 +47,7 @@ class RecipeGenerationService:
         return {"normalized_ingredients": available, "used_rag": bool(refs), "references": refs,
                 "warning": None if refs else "No matching database references were retrieved; generation can proceed without RAG."}
 
-    async def generate(self, request: GenerationRequest, previous: RecipeDraft | None = None) -> GeneratedRecipeResponse:
+    async def generate(self, request: GenerationRequest, previous: RecipeDraft | None = None, language: str = "en") -> GeneratedRecipeResponse:
         started = time.monotonic()
         request_id = uuid.uuid4()
         preview = self.preview(request)
@@ -87,23 +90,37 @@ class RecipeGenerationService:
         response_data = {"generation_id": str(generation_id), **draft.model_dump(mode="json"), "ingredients": ingredients,
                          "dietary_tags": dietary, "retrieved_recipe_ids": [str(value) for value in retrieved_ids],
                          "generation_metadata": metadata}
-        record = GeneratedRecipe(id=generation_id, request_data=request.model_dump(mode="json"), recipe_data=response_data,
+        record = GeneratedRecipe(id=generation_id, user_id=self.user_id, request_data=request.model_dump(mode="json"), recipe_data=response_data,
                                  provider=result.provider, model=result.model,
                                  retrieved_recipe_ids=[str(value) for value in retrieved_ids], validation_status="validated")
         self.db.add(record)
         self.db.commit()
         logger.info("Recipe generated request_id=%s provider=%s model=%s latency_ms=%s used_rag=%s",
                     request_id, result.provider, result.model, metadata["latency_ms"], bool(refs))
+        return await self._localized_response(record, response_data, language)
+
+    async def _localized_response(self, record: GeneratedRecipe, response_data: dict, language: str) -> GeneratedRecipeResponse:
+        """Show the validated English recipe in ``language``; if translating fails, fall back to English with a warning."""
+        if language != "en":
+            try:
+                return GeneratedRecipeResponse.model_validate(await localized_recipe_data(self.db, record, language))
+            except ProviderError as exc:
+                logger.warning("Recipe %s was generated but could not be translated to %s: %s", record.id, language, exc)
+                response_data = {**response_data, "generation_metadata": {**response_data["generation_metadata"], "translation_warning": str(exc)}}
         return GeneratedRecipeResponse.model_validate(response_data)
 
-    async def refine(self, generation_id: UUID, instructions: str) -> GeneratedRecipeResponse:
+    async def refine(self, generation_id: UUID, instructions: str, language: str = "en") -> GeneratedRecipeResponse:
         record = self.db.get(GeneratedRecipe, generation_id)
-        if record is None:
+        # Someone else's saved recipe is reported as missing, never as forbidden.
+        if record is None or (record.user_id is not None and record.user_id != self.user_id):
             raise LookupError("Generated recipe not found")
         request = GenerationRequest.model_validate(record.request_data)
         prior = RecipeDraft.model_validate({key: value for key, value in record.recipe_data.items()
             if key in RecipeDraft.model_fields})
         text = instructions.strip()
+        if language != "en":
+            # The restriction parsing below (exclusions, diets, servings) understands English only, so check it on the English meaning.
+            text = (await translate_texts([text], "en"))[0]
         for match in re.finditer(r"\b(?:remove|omit|exclude|without)\s+([a-z][a-z\s-]{1,60}?)(?=\s+(?:from|and|but|while|to|for)|[,.!?]|$)", text, re.IGNORECASE):
             excluded_name = match.group(1).strip()
             if excluded_name and excluded_name.casefold() not in {name.casefold() for name in request.excluded_ingredients}:
@@ -129,4 +146,4 @@ class RecipeGenerationService:
             request.max_preparation_time = min(request.max_preparation_time, requested_max) if request.max_preparation_time else requested_max
         request.additional_instructions = ((request.additional_instructions + "\n") if request.additional_instructions else "") + "Refinement: " + text
         # Generation uses the original saved constraints and creates a new immutable history record.
-        return await self.generate(request, previous=prior)
+        return await self.generate(request, previous=prior, language=language)

@@ -11,6 +11,7 @@ NORMALIZATION = {
     "cilantro": "coriander leaves",
     "coriander": "coriander leaves",
     "aubergine": "brinjal",
+    "aubegine": "brinjal",  # misspelling in the Zenodo/Roboflow agriculture dataset
     "eggplant": "brinjal",
     "scallion": "spring onion",
     "green onion": "spring onion",

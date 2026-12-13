@@ -69,6 +69,8 @@ def test_gemini_schema_projection_omits_sdk_unsupported_keywords_without_weakeni
             return set().union(*(keys(value) for value in node)) if node else set()
         return set()
     assert "exclusiveMinimum" not in keys(schema)
+    # Bounds make Gemini reject the schema as too complex; they are enforced locally instead.
+    assert not keys(schema) & {"minItems", "maxItems", "minimum", "maximum"}
     assert "default" not in keys(schema)
     assert set(schema["properties"]) == set(RecipeDraft.model_json_schema()["properties"])
     assert "recipe_name" in schema["required"]
@@ -291,3 +293,76 @@ async def test_repeated_provider_schema_failure_is_logged_then_translated(monkey
     assert "exception_type=ValidationError" in caplog.text
     assert "Field required" in caplog.text
     assert "traceback=" in caplog.text
+
+
+def _masala_catalog(session):
+    from app.database.seed import INGREDIENT_DATA
+
+    for name, category, aliases in INGREDIENT_DATA:
+        item = Ingredient(canonical_name=name, category=category)
+        session.add(item)
+        session.flush()
+        session.add_all(IngredientAlias(ingredient_id=item.id, alias=alias) for alias in aliases)
+    session.commit()
+
+
+def _draft_with(names, step):
+    return make_draft(
+        cuisine="Indian",
+        ingredients=[{"name": n, "quantity": 1, "unit": "tsp"} for n in names],
+        instructions=[{"step": 1, "title": "Cook", "description": step, "duration_minutes": 10}],
+    )
+
+
+@pytest.mark.parametrize(("listed", "step"), [
+    (["garlic", "onion"], "Peel 3 garlic cloves and fry them with the onion."),       # 'cloves' is also a spice
+    (["garlic", "onion"], "Crush a clove of garlic and add the onion."),
+    (["cumin powder", "onion"], "Stir the cumin powder into the onion."),            # 'cumin' is a different ingredient
+    (["red chili powder", "onion"], "Add red chili powder to the onion."),           # 'red chili' is a different ingredient
+    (["coriander powder", "onion"], "Add coriander powder and the onion."),
+    (["onion", "salt"], "Season with salt and pepper and cook the onion."),                  # 'pepper' must not demand capsicum
+])
+def test_method_check_ignores_longer_listed_names_and_garlic_cloves(catalog_session, listed, step):
+    _masala_catalog(catalog_session)
+    request = GenerationRequest(ingredients=listed, cuisine="Indian")
+    validate_and_annotate(catalog_session, request, _draft_with(listed, step))  # must not raise
+
+
+def test_method_check_still_catches_a_genuinely_missing_ingredient(catalog_session):
+    _masala_catalog(catalog_session)
+    request = GenerationRequest(ingredients=["onion"], cuisine="Indian")
+    with pytest.raises(RecipeValidationError, match="cumin"):
+        validate_and_annotate(catalog_session, request, _draft_with(["cumin powder", "onion"], "Toast the cumin, then add the onion."))
+    with pytest.raises(RecipeValidationError, match="cloves"):
+        validate_and_annotate(catalog_session, request, _draft_with(["onion"], "Add 4 cloves and the onion."))  # the spice, not garlic
+
+
+def test_vegan_accepts_tamarind_and_masalas_but_not_ghee(catalog_session):
+    _masala_catalog(catalog_session)
+    ok = GenerationRequest(ingredients=["tamarind"], cuisine="Indian", dietary_preferences=["vegan"])
+    validate_and_annotate(catalog_session, ok, _draft_with(["tamarind", "garam masala", "turmeric"], "Simmer everything."))
+    with pytest.raises(RecipeValidationError, match="vegan"):
+        validate_and_annotate(catalog_session, ok, _draft_with(["ghee", "tamarind"], "Simmer everything."))
+
+
+def test_gluten_free_does_not_trust_asafoetida(catalog_session):
+    _masala_catalog(catalog_session)
+    request = GenerationRequest(ingredients=["turmeric"], cuisine="Indian", dietary_preferences=["gluten_free"])
+    validate_and_annotate(catalog_session, request, _draft_with(["turmeric", "cumin"], "Simmer."))
+    with pytest.raises(RecipeValidationError, match="gluten_free"):  # commonly cut with wheat flour
+        validate_and_annotate(catalog_session, request, _draft_with(["turmeric", "hing"], "Simmer."))
+
+
+@pytest.mark.parametrize("diet", ["vegetarian", "egg_free", "gluten_free"])
+def test_paneer_is_accepted_for_diets_it_satisfies(catalog_session, diet):
+    _masala_catalog(catalog_session)  # paneer is catalogued as "protein", not "dairy"
+    request = GenerationRequest(ingredients=["paneer", "tomato"], cuisine="Indian", dietary_preferences=[diet])
+    validate_and_annotate(catalog_session, request, _draft_with(["paneer", "tomato", "garam masala"], "Simmer."))
+
+
+@pytest.mark.parametrize("diet", ["vegan", "dairy_free"])
+def test_paneer_is_still_rejected_for_vegan_and_dairy_free(catalog_session, diet):
+    _masala_catalog(catalog_session)
+    request = GenerationRequest(ingredients=["paneer", "tomato"], cuisine="Indian", dietary_preferences=[diet])
+    with pytest.raises(RecipeValidationError, match=diet):
+        validate_and_annotate(catalog_session, request, _draft_with(["paneer", "tomato"], "Simmer."))

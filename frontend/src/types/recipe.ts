@@ -9,7 +9,7 @@ export type Recommendation = {
   recipe_id: string; recipe_name: string; ingredient_coverage: number; total_required_ingredients: number; matched_ingredients: string[]
   missing_ingredients: string[]; optional_missing_ingredients: string[]; ranking_score: number
   semantic_similarity: number | null; recommendation_reason: string; ranking_explanation: string; preparation_time: number | null
-  cuisine: string | null; dietary_tags: Record<string, boolean | null>
+  cuisine: string | null; image_url: string | null; dietary_tags: Record<string, boolean | null>
 }
 export type RecommendationResponse = { recommendations: Recommendation[]; semantic_available: boolean; warnings: string[] }
 export type RecipeFilters = { dietary_preferences: string[]; cuisine_preference: string; meal_type_preference: string; max_preparation_time: string }

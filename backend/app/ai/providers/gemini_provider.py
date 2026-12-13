@@ -8,6 +8,7 @@ from google.genai import types
 from pydantic import ValidationError
 
 from app.ai.providers.base import (
+    FALLBACK_CATEGORIES, gemini_model_chain,
     ProviderError, ProviderResult, classify_provider_exception,
     log_original_exception, validation_error_category,
 )
@@ -15,9 +16,11 @@ from app.core.config import settings
 from app.schemas.generation import RecipeDraft
 
 logger = logging.getLogger(__name__)
+# minItems/maxItems/minimum/maximum are deliberately NOT forwarded: Gemini rejects the recipe schema with
+# "too many states for serving" when they are present. RecipeDraft still enforces every bound locally.
 GEMINI_JSON_SCHEMA_KEYS = {
     "$id", "$defs", "$ref", "$anchor", "type", "format", "title", "description", "enum",
-    "items", "prefixItems", "minItems", "maxItems", "minimum", "maximum", "anyOf", "oneOf",
+    "items", "prefixItems", "anyOf", "oneOf",
     "properties", "additionalProperties", "required", "propertyOrdering",
 }
 
@@ -60,7 +63,23 @@ class GeminiRecipeProvider:
         self.client = genai.Client(api_key=settings.GEMINI_API_KEY)
 
     async def generate(self, system_prompt: str, user_prompt: str, timeout_seconds: float | None = None) -> ProviderResult:
-        timeout_budget = timeout_seconds or settings.LLM_REQUEST_TIMEOUT_SECONDS
+        """Try the primary model with a short budget, then the fallback model with whatever time is left."""
+        loop = asyncio.get_running_loop()
+        total_deadline = loop.time() + (timeout_seconds or settings.LLM_REQUEST_TIMEOUT_SECONDS)
+        models = gemini_model_chain()
+        for index, model in enumerate(models):
+            remaining = total_deadline - loop.time()
+            is_last = index == len(models) - 1
+            budget = remaining if is_last else min(remaining, settings.GEMINI_PRIMARY_TIMEOUT_SECONDS)
+            try:
+                return await self._generate_with(model, system_prompt, user_prompt, max(budget, 0.0))
+            except ProviderError as exc:
+                if is_last or exc.category not in FALLBACK_CATEGORIES:
+                    raise
+                logger.warning("Gemini model %s failed (%s); falling back to %s", model, exc.category, models[index + 1])
+        raise ProviderError("The Gemini provider request failed.", "provider_unavailable", 503)
+
+    async def _generate_with(self, model: str, system_prompt: str, user_prompt: str, timeout_budget: float) -> ProviderResult:
         deadline = asyncio.get_running_loop().time() + timeout_budget
         for attempt in range(settings.LLM_MAX_RETRIES + 1):
             try:
@@ -68,7 +87,7 @@ class GeminiRecipeProvider:
                 if remaining <= 0:
                     raise TimeoutError("LLM request deadline elapsed")
                 response = await asyncio.wait_for(self.client.aio.models.generate_content(
-                    model=self.model_name,
+                    model=model,
                     contents=user_prompt,
                     config=types.GenerateContentConfig(
                         system_instruction=system_prompt,
@@ -98,7 +117,7 @@ class GeminiRecipeProvider:
                     raise ProviderError(message, category, status)
                 usage = getattr(response, "usage_metadata", None)
                 return ProviderResult(
-                    RecipeDraft.model_validate_json(response.text), self.provider_name, self.model_name,
+                    RecipeDraft.model_validate_json(response.text), self.provider_name, model,
                     getattr(usage, "prompt_token_count", None), getattr(usage, "candidates_token_count", None),
                 )
             except ValidationError as exc:

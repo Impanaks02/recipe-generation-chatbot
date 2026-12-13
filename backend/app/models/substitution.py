@@ -23,6 +23,8 @@ class Substitution(Base):
     culinary_role: Mapped[Optional[str]] = mapped_column(String(120))
     substitution_ratio: Mapped[Optional[float]] = mapped_column(Numeric(8, 3))
     compatibility_notes: Mapped[Optional[str]] = mapped_column(Text)
+    # {"hi": "..."} translations of compatibility_notes
+    notes_translations: Mapped[dict[str, Any]] = mapped_column(JSONB, default=dict, server_default=text("'{}'::jsonb"), nullable=False)
     dietary_tags: Mapped[dict[str, Any]] = mapped_column(JSONB, default=dict, server_default=text("'{}'::jsonb"), nullable=False)
     is_verified: Mapped[bool] = mapped_column(Boolean, default=False, server_default=text("false"), nullable=False)
     created_at: Mapped[datetime] = mapped_column(server_default=func.now(), nullable=False)

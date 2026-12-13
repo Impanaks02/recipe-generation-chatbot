@@ -1,35 +1,38 @@
-# Set `path` to this directory or an absolute path when training.
+# Class list for the trained YOLO weights (datasets/ingredients/models/best.pt).
+# It must match the model's classes exactly; the detector refuses mismatched weights.
+# Trained on the Zenodo multi-class fruit & vegetable set (CC BY 4.0); see data-pipeline/notebooks/train_yolo_colab.ipynb.
 path: .
 train: images/train
 val: images/val
 test: images/test
 names:
-  0: tomato
-  1: onion
-  2: potato
-  3: carrot
-  4: capsicum
-  5: spinach
-  6: cabbage
-  7: cauliflower
-  8: cucumber
-  9: brinjal
-  10: apple
-  11: banana
-  12: orange
-  13: mango
-  14: lemon
-  15: rice
-  16: paneer
-  17: tofu
-  18: egg
-  19: chicken
-  20: chickpeas
-  21: garlic
-  22: ginger
-  23: coriander leaves
-  24: cumin
-  25: turmeric
-  26: black pepper
-  27: olive oil
-  28: coconut milk
+  0: apple
+  1: apricot
+  2: brinjal
+  3: banana
+  4: bean
+  5: carrot
+  6: cherry
+  7: courgette
+  8: dragonfruit
+  9: durian
+  10: fig
+  11: grape
+  12: lemon
+  13: lime
+  14: lychee
+  15: mango
+  16: orange
+  17: peach
+  18: pear
+  19: pepper
+  20: pineapple
+  21: plum
+  22: pomegranate
+  23: quince
+  24: radish
+  25: rice
+  26: salad
+  27: strawberry
+  28: tomato
+  29: watermelon

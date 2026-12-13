@@ -94,6 +94,7 @@ class RecipeRecommendation(BaseModel):
     ranking_explanation: str
     preparation_time: Optional[int] = None
     cuisine: Optional[str] = None
+    image_url: Optional[str] = None
     dietary_tags: dict[str, object]
 
 

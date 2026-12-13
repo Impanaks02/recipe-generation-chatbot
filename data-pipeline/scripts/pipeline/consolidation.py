@@ -68,6 +68,7 @@ def consolidate(source_root: Path, output_root: Path) -> dict:
 
                 candidate_labels = [
                     image.with_suffix(".txt"),
+                    image.parent.parent / "labels" / f"{image.stem}.txt",  # <split>/images + <split>/labels
                     image.parent.parent / "labels" / split_name / f"{image.stem}.txt",
                     source_dir / "labels" / split_name / f"{image.stem}.txt",
                 ]

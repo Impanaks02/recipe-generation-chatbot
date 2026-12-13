@@ -8,6 +8,7 @@ from fastapi import APIRouter, Depends, File, Form, HTTPException, Request, Uplo
 from sqlalchemy.exc import SQLAlchemyError
 from sqlalchemy.orm import Session
 
+from app.api.deps import get_optional_user, resolve_user_id
 from app.core.image_config import MAX_IMAGE_BYTES
 from app.core.rate_limit import enforce_upload_rate_limit
 from app.database.dependencies import get_db
@@ -27,8 +28,10 @@ async def upload_image(
     file: UploadFile = File(...),
     user_id: Optional[UUID] = Form(default=None),
     db: Session = Depends(get_db),
+    current: Optional[User] = Depends(get_optional_user),
     _: None = Depends(enforce_upload_rate_limit),
 ) -> ImageUploadResponse:
+    user_id = resolve_user_id(current, user_id)
     if user_id is not None and db.get(User, user_id) is None:
         raise HTTPException(status_code=404, detail="User not found")
     if request.headers.get("content-length"):

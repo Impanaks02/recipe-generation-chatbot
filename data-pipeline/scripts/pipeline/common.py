@@ -6,7 +6,7 @@ from pathlib import Path
 from typing import Any, Iterable
 
 
-PROJECT_ROOT = Path(__file__).resolve().parents[2]
+PROJECT_ROOT = Path(__file__).resolve().parents[3]
 DATASETS_ROOT = PROJECT_ROOT / "datasets"
 RAW_ROOT = DATASETS_ROOT / "raw"
 METADATA_ROOT = DATASETS_ROOT / "metadata"

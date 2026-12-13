@@ -42,3 +42,7 @@ uploads/
 .vscode/
 *.swp
 !**/.env.example
+
+# Generated detector benchmark set (rebuild with data-pipeline/scripts/build_benchmark_set.py)
+datasets/kitchen_test/
+datasets/yolo_dataset/

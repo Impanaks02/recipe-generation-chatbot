@@ -3,7 +3,10 @@ from __future__ import annotations
 from typing import Optional
 
 from datetime import datetime
-from sqlalchemy import Boolean, ForeignKey, String, Text, UniqueConstraint, func
+from typing import Any
+
+from sqlalchemy import JSON, Boolean, ForeignKey, String, Text, UniqueConstraint, func, text
+from sqlalchemy.dialects.postgresql import JSONB
 from sqlalchemy.orm import Mapped, mapped_column, relationship
 
 from app.database.base import Base, TimestampMixin
@@ -17,6 +20,10 @@ class Ingredient(TimestampMixin, Base):
     category: Mapped[str] = mapped_column(String(60), nullable=False)
     description: Mapped[Optional[str]] = mapped_column(Text)
     is_allergen: Mapped[bool] = mapped_column(Boolean, default=False, server_default="false", nullable=False)
+    # Display names per language code, e.g. {"hi": "टमाटर"}; the English canonical_name stays the identifier.
+    translations: Mapped[dict[str, Any]] = mapped_column(
+        JSON().with_variant(JSONB(), "postgresql"), default=dict, server_default=text("'{}'"), nullable=False
+    )
 
     aliases: Mapped[list[IngredientAlias]] = relationship(back_populates="ingredient", cascade="all, delete-orphan", order_by="IngredientAlias.alias")
     user_ingredients: Mapped[list[UserIngredient]] = relationship(back_populates="ingredient")

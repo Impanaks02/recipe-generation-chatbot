@@ -32,6 +32,8 @@ class Recipe(TimestampMixin, Base):
     source_url: Mapped[Optional[str]] = mapped_column(String(1024))
     source_identifier: Mapped[Optional[str]] = mapped_column(String(200))
     is_verified: Mapped[bool] = mapped_column(Boolean, default=False, server_default=text("false"), nullable=False)
+    # {"hi": {"name": ..., "description": ..., "steps": [...]}}; English columns stay the source of truth.
+    translations: Mapped[dict[str, Any]] = mapped_column(JSONB, default=dict, server_default=text("'{}'::jsonb"), nullable=False)
 
     ingredients: Mapped[list[RecipeIngredient]] = relationship(back_populates="recipe", cascade="all, delete-orphan", order_by="RecipeIngredient.id")
     steps: Mapped[list[RecipeStep]] = relationship(back_populates="recipe", cascade="all, delete-orphan", order_by="RecipeStep.step_number")
@@ -131,11 +133,17 @@ class GeneratedRecipe(Base):
     """AI output is stored separately from curated/imported recipes."""
     __tablename__ = "generated_recipes"
 
+    __table_args__ = (Index("ix_generated_recipes_user_id_created_at", "user_id", "created_at"),)
+
     id: Mapped[uuid.UUID] = mapped_column(Uuid(as_uuid=True), primary_key=True, default=uuid.uuid4)
+    # NULL for recipes generated while signed out; those stay readable by id only.
+    user_id: Mapped[Optional[uuid.UUID]] = mapped_column(Uuid(as_uuid=True), ForeignKey("users.id", ondelete="CASCADE"), nullable=True)
     request_data: Mapped[dict[str, Any]] = mapped_column(JSONB, nullable=False)
     recipe_data: Mapped[dict[str, Any]] = mapped_column(JSONB, nullable=False)
     provider: Mapped[str] = mapped_column(String(32), nullable=False)
     model: Mapped[str] = mapped_column(String(120), nullable=False)
     retrieved_recipe_ids: Mapped[list[str]] = mapped_column(JSONB, default=list, nullable=False)
     validation_status: Mapped[str] = mapped_column(String(32), nullable=False)
+    # Cached display translations of recipe_data per language; the validated English text is never replaced.
+    translations: Mapped[dict[str, Any]] = mapped_column(JSONB, default=dict, server_default=text("'{}'::jsonb"), nullable=False)
     created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), server_default=func.now(), nullable=False)

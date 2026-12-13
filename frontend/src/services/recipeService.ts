@@ -20,14 +20,14 @@ export async function listRecipes(params?: Record<string, string | number>): Pro
   return (await api.get<{ items: RecipeSummary[]; total: number }>('/api/recipes', { params })).data
 }
 
-export function formatRecipeError(error: unknown): string {
+export function formatRecipeError(error: unknown, t: (key: string) => string): string {
   const timeoutMessage = getHttpTimeoutMessage(error)
-  if (timeoutMessage) return timeoutMessage
+  if (timeoutMessage) return t('error.timeout')
   if (axios.isAxiosError(error)) {
     const detail = error.response?.data?.detail
     if (typeof detail === 'string') return detail
     if (detail && typeof detail.message === 'string') return detail.message
-    if (error.response?.status === 503) return 'Recipe service is temporarily unavailable. Please try again shortly.'
+    if (error.response?.status === 503) return t('error.recipe_unavailable')
   }
-  return error instanceof Error ? error.message : 'The recipe request could not be completed.'
+  return error instanceof Error ? error.message : t('error.recipe_failed')
 }

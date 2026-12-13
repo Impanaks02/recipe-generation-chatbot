@@ -176,13 +176,25 @@ class FakeVisionProvider:
 
 
 @pytest.mark.asyncio
-async def test_hybrid_skips_vlm_for_confident_yolo(monkeypatch: pytest.MonkeyPatch) -> None:
+async def test_hybrid_skips_vlm_for_confident_yolo_when_always_run_is_off(monkeypatch: pytest.MonkeyPatch) -> None:
+    import app.ai.detection.hybrid_detector as module
+    provider = FakeVisionProvider()
+    monkeypatch.setattr(module, "get_vision_provider", lambda: provider)
+    monkeypatch.setattr(module.settings, "HYBRID_ALWAYS_RUN_VLM", False)
+    yolo = YoloResult(available=True, detections=[YoloDetection(class_name="tomato", confidence=0.91, bbox=BoundingBox(x1=0, y1=0, x2=20, y2=20))])
+    result = await run_hybrid(b"image", "image/jpeg", yolo)
+    assert result.vlm is None and provider.calls == 0
+
+
+@pytest.mark.asyncio
+async def test_hybrid_runs_vlm_even_for_confident_yolo_by_default(monkeypatch: pytest.MonkeyPatch) -> None:
+    # YOLO only knows ~30 classes; a fridge photo needs the vision LLM to name everything else.
     import app.ai.detection.hybrid_detector as module
     provider = FakeVisionProvider()
     monkeypatch.setattr(module, "get_vision_provider", lambda: provider)
     yolo = YoloResult(available=True, detections=[YoloDetection(class_name="tomato", confidence=0.91, bbox=BoundingBox(x1=0, y1=0, x2=20, y2=20))])
     result = await run_hybrid(b"image", "image/jpeg", yolo)
-    assert result.vlm is None and provider.calls == 0
+    assert result.vlm is not None and provider.calls == 1
 
 
 @pytest.mark.asyncio

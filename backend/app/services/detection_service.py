@@ -20,6 +20,30 @@ from app.services.image_storage import LocalImageStorage
 from app.services.ingredient_normalizer import IngredientNormalizer
 
 
+def merge_predictions(predictions: list[IngredientPrediction]) -> list[IngredientPrediction]:
+    """One entry per ingredient: seven tomato boxes become "tomato x7", and YOLO + vision-LLM sightings are combined."""
+    merged: dict[object, IngredientPrediction] = {}
+    for item in predictions:
+        name = (item.canonical_name or item.original_name).strip().casefold()
+        key: object = item.ingredient_id if item.ingredient_id is not None else name
+        current = merged.get(key)
+        if current is None:
+            merged[key] = item.model_copy()
+            continue
+        if (item.confidence or 0) > (current.confidence or 0):
+            top, other = item, current
+        else:
+            top, other = current, item
+        combined = top.model_copy(update={
+            "count": current.count + item.count,
+            "bounding_box": top.bounding_box or other.bounding_box,
+            "visual_description": top.visual_description or other.visual_description,
+            "source": top.source if top.source == other.source else "yolo+vlm",
+        })
+        merged[key] = combined
+    return list(merged.values())
+
+
 class DetectionService:
     def __init__(self, db: Session, storage: LocalImageStorage | None = None) -> None:
         self.db = db
@@ -54,7 +78,7 @@ class DetectionService:
                 requires_confirmation=True,
                 unresolved=normalized.unresolved,
                 source="yolo",
-                bounding_box=detection.bbox,
+                bounding_box=detection.bbox.model_dump(),  # detector and API use separate BoundingBox classes
             ))
         return predictions
 
@@ -87,8 +111,8 @@ class DetectionService:
     ) -> DetectionResponse:
         predictions = self._normalize_yolo(yolo_result) if yolo_result is not None else []
         if vlm_result is not None:
-            # Keep one record per model prediction; same-name detections are not assumed to be the same object.
             predictions.extend(self._normalize_vlm(vlm_result))
+        predictions = merge_predictions(predictions)  # the raw per-box results are still stored in raw_detection_results
         raw: dict[str, object] = {}
         model_names: list[str] = []
         if yolo_result is not None:

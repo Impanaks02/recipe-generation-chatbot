@@ -20,7 +20,7 @@ class HybridResult:
 
 async def run_hybrid(image_bytes: bytes, mime_type: str, yolo_result: YoloResult) -> HybridResult:
     warnings: list[str] = []
-    uncertain = not yolo_result.available or not yolo_result.detections or any(
+    uncertain = settings.HYBRID_ALWAYS_RUN_VLM or not yolo_result.available or not yolo_result.detections or any(
         detection.confidence < settings.YOLO_CONFIDENCE_THRESHOLD for detection in yolo_result.detections
     )
     if not yolo_result.available and yolo_result.warning:

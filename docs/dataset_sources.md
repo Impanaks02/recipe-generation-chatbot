@@ -7,8 +7,8 @@
 - Purpose: Fruit and vegetable class recognition
 - License: Existing repository license metadata should be inspected in `datasets/fruits-360-100x100/LICENSE`; the license was not inferred from this document.
 - Source-reported image count: Not recorded by this pipeline
-- Actual downloaded image count: Reported by `python scripts/generate_dataset_report.py` after inspection
-- Download: `python scripts/download_datasets.py --dataset fruits-360`
+- Actual downloaded image count: Reported by `python data-pipeline/scripts/generate_dataset_report.py` after inspection
+- Download: `python data-pipeline/scripts/download_datasets.py --dataset fruits-360`
 - Note: Existing clones are preserved. This classification dataset is never converted to YOLO or included in object-detection consolidation.
 
 ## Food Ingredients Dataset — foodai-gtltk
@@ -19,7 +19,7 @@
 - License: Not verified automatically; verify the Roboflow project page and record the project license before reuse.
 - Source-reported image count: Not assumed
 - Actual downloaded image count: Generated from disk by the reporting script
-- Download: Configure `ROBOFLOW_API_KEY`, then run `python scripts/download_datasets.py --dataset food-ingredients-4196`
+- Download: Configure `ROBOFLOW_API_KEY`, then run `python data-pipeline/scripts/download_datasets.py --dataset food-ingredients-4196`
 - Note: The pipeline discovers available versions through the Roboflow SDK and does not assume a version.
 
 ## Food Ingredients Dataset — deteccion-de-alimentos
@@ -30,7 +30,7 @@
 - License: Not verified automatically; verify the Roboflow project page and record the project license before reuse.
 - Source-reported image count: Not assumed
 - Actual downloaded image count: Generated from disk by the reporting script
-- Download: Configure `ROBOFLOW_API_KEY`, then run `python scripts/download_datasets.py --dataset food-ingredients-9780`
+- Download: Configure `ROBOFLOW_API_KEY`, then run `python data-pipeline/scripts/download_datasets.py --dataset food-ingredients-9780`
 - Note: The pipeline discovers available versions through the Roboflow SDK and does not assume a version.
 
 ## Multi-Class Fruit and Vegetable Detection
@@ -42,5 +42,5 @@
 - Purpose: Multi-class fruit and vegetable object detection
 - Source-reported image count: Not assumed
 - Actual downloaded image count: Generated from disk by the reporting script
-- Download: `python scripts/download_datasets.py --dataset multiclass-fruits-vegetables`
+- Download: `python data-pipeline/scripts/download_datasets.py --dataset multiclass-fruits-vegetables`
 - Archive: `AgricultureDataset.zip`

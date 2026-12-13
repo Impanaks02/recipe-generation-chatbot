@@ -6,9 +6,10 @@ export type GenerationRequest = {
 export type GeneratedIngredient = {
   name: string; normalized_name: string | null; ingredient_id: number | null
   quantity: number | null; unit: string | null; status: 'available' | 'missing' | 'unknown'; optional: boolean
+  display_name?: string  // the name in the active language (set when the recipe was translated)
 }
 export type GeneratedRecipe = {
-  generation_id: string; recipe_name: string; description: string; cuisine: string | null
+  generation_id: string; language?: string; recipe_name: string; description: string; cuisine: string | null
   meal_type: string | null; difficulty: string; servings: number; preparation_time: number
   cooking_time: number; total_time: number; ingredients: GeneratedIngredient[]
   instructions: { step: number; title: string; description: string; duration_minutes: number | null }[]

@@ -54,6 +54,7 @@ class IngredientPrediction(BaseModel):
     unresolved: bool = False
     source: str
     bounding_box: Optional[BoundingBox] = None
+    count: int = Field(default=1, ge=1, description="How many detections were merged into this entry")
 
 
 class DetectionResponse(BaseModel):

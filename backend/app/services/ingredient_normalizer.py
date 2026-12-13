@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import re
+import unicodedata
 from dataclasses import dataclass
 
 from sqlalchemy import select
@@ -43,8 +44,20 @@ class IngredientNormalizer:
 
     @staticmethod
     def clean_name(name: str) -> str:
-        punctuation_cleaned = re.sub(r"[^\w\s]", " ", name.strip().lower())
-        return re.sub(r"\s+", " ", punctuation_cleaned).strip()
+        # Keep letters, combining marks (Indic vowel signs!), digits and underscores; everything else becomes a space.
+        lowered = unicodedata.normalize("NFC", name.strip().lower())
+        kept = "".join(ch if ch == "_" or ch.isspace() or unicodedata.category(ch)[0] in "LMN" else " " for ch in lowered)
+        return re.sub(r"\s+", " ", kept).strip()
+
+    @staticmethod
+    def strip_accents(text: str) -> str:
+        """'œuf' / 'épinards' -> 'oeuf' / 'epinards' so unaccented typing still matches French names."""
+        text = text.replace("œ", "oe").replace("æ", "ae")
+        # Only Latin letters (below U+0250) are decomposed; Indic scripts keep their vowel marks.
+        return "".join(
+            "".join(c for c in unicodedata.normalize("NFD", ch) if unicodedata.category(c) != "Mn") if ord(ch) < 0x250 else ch
+            for ch in text
+        )
 
     @staticmethod
     def _lookup_forms(clean: str) -> list[str]:
@@ -79,7 +92,11 @@ class IngredientNormalizer:
         if not clean:
             return NormalizedIngredient(name, clean, None, None, True)
         self._load_catalog()
-        for form in self._lookup_forms(clean):
+        candidates = [clean]
+        unaccented = self.strip_accents(clean)
+        if unaccented != clean:
+            candidates.append(unaccented)
+        for form in [f for base in candidates for f in self._lookup_forms(base)]:
             match = self._canonical.get(form) or self._aliases.get(form)
             if match is not None:
                 ingredient_id, canonical_name = match

@@ -31,7 +31,7 @@ def _install_fake_db():
 
 
 def test_generate_endpoint_returns_successful_structured_response(monkeypatch):
-    async def fake_generate(self, payload):
+    async def fake_generate(self, payload, **_kwargs):
         return _response()
     monkeypatch.setattr(RecipeGenerationService, "generate", fake_generate)
     _install_fake_db()
@@ -46,7 +46,7 @@ def test_generate_endpoint_returns_successful_structured_response(monkeypatch):
 
 
 def test_generate_endpoint_returns_safe_diagnostic_for_invalid_provider_output(monkeypatch):
-    async def fail_generation(self, payload):
+    async def fail_generation(self, payload, **_kwargs):
         raise GenerationOutputError(
             "The AI provider response did not meet the required recipe schema after a correction attempt.",
             "recipe_schema_validation",

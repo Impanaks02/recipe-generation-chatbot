@@ -19,7 +19,24 @@ DAIRY_WORDS = {"milk", "cheese", "paneer", "butter", "cream", "yogurt", "ghee", 
 GLUTEN_WORDS = {"wheat", "flour", "semolina", "pasta", "bread", "soy sauce", "miso"}
 GLUTEN_SAFE_GRAINS = {"rice", "quinoa", "corn", "cornmeal"}
 KNOWN_PLANT_PROTEINS = {"tofu", "chickpeas", "black beans", "lentils", "peanuts"}
-KNOWN_OTHER_PLANTS = {"garlic", "ginger", "soy sauce", "miso paste", "kombu", "water", "salt", "coconut milk"}
+KNOWN_OTHER_PLANTS = {"garlic", "ginger", "soy sauce", "miso paste", "kombu", "water", "salt", "coconut milk", "tamarind"}
+# Commonly cut with wheat flour, so "gluten-free" can't be verified from the name alone.
+GLUTEN_UNCERTAIN = {"asafoetida"}
+
+
+def _text_without_listed_names(text: str, listed: list[Ingredient]) -> str:
+    """Prepare the method text for the "unlisted ingredient mentioned" check.
+
+    Names of ingredients that ARE listed are blanked out, so "cumin powder" doesn't also count as a mention of
+    the different ingredient "cumin". Garlic cloves are rewritten to "garlic" so they don't read as the spice.
+    """
+    text = re.sub(r"(?<!\w)(?:garlic\s+cloves?|cloves?\s+of\s+garlic|cloves?\s+garlic)(?!\w)", " garlic ", text)
+    names = {item.canonical_name.casefold() for item in listed}
+    for item in listed:
+        names.update(alias.alias.casefold() for alias in item.aliases)
+    for name in sorted(names, key=len, reverse=True):
+        text = re.sub(r"(?<!\w)" + re.escape(name) + r"(?!\w)", " ", text)
+    return text
 
 
 def validate_and_annotate(db, request: GenerationRequest, draft: RecipeDraft) -> tuple[RecipeDraft, list[dict[str, object]], dict[str, bool | None]]:
@@ -73,24 +90,31 @@ def validate_and_annotate(db, request: GenerationRequest, draft: RecipeDraft) ->
                         compatible = False
                     elif category in PLANT_CATEGORIES or (category == "grain" and name not in {"wheat", "semolina", "pasta"}) or name in KNOWN_PLANT_PROTEINS or name in KNOWN_OTHER_PLANTS:
                         compatible = True
-                    elif category == "dairy" and diet == "vegetarian":
+                    elif (category == "dairy" or name in DAIRY_WORDS) and diet == "vegetarian":  # paneer is catalogued as "protein"
                         compatible = True
                     else:
                         compatible = None
                 elif diet == "dairy_free":
                     compatible = False if name in DAIRY_WORDS or category == "dairy" else True if category in PLANT_CATEGORIES or name in KNOWN_PLANT_PROTEINS or (category == "grain" and name in GLUTEN_SAFE_GRAINS) or name in KNOWN_OTHER_PLANTS else None
                 elif diet == "egg_free":
-                    compatible = False if name in {"egg", "eggs", "mayonnaise"} else True if category in PLANT_CATEGORIES or category in {"grain", "dairy"} or name in KNOWN_PLANT_PROTEINS or name in KNOWN_OTHER_PLANTS else None
+                    compatible = False if name in {"egg", "eggs", "mayonnaise"} else True if category in PLANT_CATEGORIES or category in {"grain", "dairy"} or name in DAIRY_WORDS or name in KNOWN_PLANT_PROTEINS or name in KNOWN_OTHER_PLANTS else None
                 elif diet == "gluten_free":
-                    compatible = False if name in GLUTEN_WORDS else True if category in PLANT_CATEGORIES or name in KNOWN_PLANT_PROTEINS or name in KNOWN_OTHER_PLANTS or name in GLUTEN_SAFE_GRAINS else None
+                    compatible = False if name in GLUTEN_WORDS else None if name in GLUTEN_UNCERTAIN else True if category in PLANT_CATEGORIES or category == "dairy" or name in DAIRY_WORDS or name in KNOWN_PLANT_PROTEINS or name in KNOWN_OTHER_PLANTS or name in GLUTEN_SAFE_GRAINS else None
                 else:
                     compatible = None
                 if compatible is False:
                     raise RecipeValidationError(f"Generated recipe violates dietary restriction '{diet}'")
                 if compatible is None:
                     raise RecipeValidationError(f"Cannot verify '{diet}' compatibility of ingredient: {component.name}")
-    method_text = " ".join(step.description.casefold() for step in draft.instructions)
+    method_text = _text_without_listed_names(
+        " ".join(step.description.casefold() for step in draft.instructions),
+        [catalog[i] for i in listed_ids],
+    )
     for item in catalog.values():
-        if item.id not in listed_ids and re.search(r"(?<!\w)" + re.escape(item.canonical_name.casefold()) + r"(?!\w)", method_text):
+        if item.id in listed_ids:
+            continue
+        ingredient_name = item.canonical_name.casefold()
+        # Cheap substring prefilter: only run the word-boundary regex when the name appears at all.
+        if ingredient_name in method_text and re.search(r"(?<!\w)" + re.escape(ingredient_name) + r"(?!\w)", method_text):
             raise RecipeValidationError(f"Cooking instructions refer to an ingredient missing from the ingredient list: {item.canonical_name}")
     return draft, annotated, diet_values

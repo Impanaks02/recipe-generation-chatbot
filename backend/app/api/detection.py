@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+from typing import Optional
 from uuid import UUID
 
 from fastapi import APIRouter, Depends, HTTPException
@@ -8,6 +9,7 @@ from sqlalchemy.dialects.postgresql import insert as pg_insert
 from sqlalchemy.exc import SQLAlchemyError
 from sqlalchemy.orm import Session
 
+from app.api.deps import get_optional_user, resolve_user_id
 from app.database.dependencies import get_db
 from app.models import Ingredient, IngredientDetection, User, UserIngredient
 from app.schemas.image_schema import (
@@ -24,18 +26,30 @@ router = APIRouter(tags=["ingredient detection"])
 
 
 @router.post("/detect/vlm", response_model=DetectionResponse, status_code=201)
-async def detect_vlm(payload: DetectionRequest, db: Session = Depends(get_db)) -> DetectionResponse:
-    return await DetectionService(db).detect_vlm(payload.image_id, payload.user_id)
+async def detect_vlm(
+    payload: DetectionRequest,
+    db: Session = Depends(get_db),
+    current: Optional[User] = Depends(get_optional_user),
+) -> DetectionResponse:
+    return await DetectionService(db).detect_vlm(payload.image_id, resolve_user_id(current, payload.user_id))
 
 
 @router.post("/detect/yolo", response_model=DetectionResponse, status_code=201)
-async def detect_yolo(payload: DetectionRequest, db: Session = Depends(get_db)) -> DetectionResponse:
-    return await DetectionService(db).detect_yolo(payload.image_id, payload.user_id)
+async def detect_yolo(
+    payload: DetectionRequest,
+    db: Session = Depends(get_db),
+    current: Optional[User] = Depends(get_optional_user),
+) -> DetectionResponse:
+    return await DetectionService(db).detect_yolo(payload.image_id, resolve_user_id(current, payload.user_id))
 
 
 @router.post("/detect/hybrid", response_model=DetectionResponse, status_code=201)
-async def detect_hybrid(payload: DetectionRequest, db: Session = Depends(get_db)) -> DetectionResponse:
-    return await DetectionService(db).detect_hybrid(payload.image_id, payload.user_id)
+async def detect_hybrid(
+    payload: DetectionRequest,
+    db: Session = Depends(get_db),
+    current: Optional[User] = Depends(get_optional_user),
+) -> DetectionResponse:
+    return await DetectionService(db).detect_hybrid(payload.image_id, resolve_user_id(current, payload.user_id))
 
 
 @router.get("/detections/{detection_id}", response_model=DetectionRecordResponse)
@@ -44,7 +58,12 @@ def read_detection(detection_id: UUID, db: Session = Depends(get_db)) -> Detecti
 
 
 @router.post("/confirm", response_model=ConfirmIngredientsResponse)
-def confirm_ingredients(payload: ConfirmIngredientsRequest, db: Session = Depends(get_db)) -> ConfirmIngredientsResponse:
+def confirm_ingredients(
+    payload: ConfirmIngredientsRequest,
+    db: Session = Depends(get_db),
+    current: Optional[User] = Depends(get_optional_user),
+) -> ConfirmIngredientsResponse:
+    payload.user_id = resolve_user_id(current, payload.user_id)
     record = db.scalar(select(IngredientDetection).where(IngredientDetection.id == payload.detection_id).with_for_update())
     if record is None:
         raise HTTPException(status_code=404, detail="Detection not found")

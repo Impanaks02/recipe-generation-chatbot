@@ -1,3 +1,6 @@
+# Pinned so volumes (recipegenerationchatbot_*) stay attached regardless of folder name.
+name: recipegenerationchatbot
+
 services:
   postgres:
     image: pgvector/pgvector:pg16
